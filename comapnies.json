@@ -1,0 +1,1273 @@
+{
+    "metadata": {
+      "title": "Off-Campus Internship 2026 Calendar - Complete Details",
+      "last_updated": "November 2025",
+      "source": "Compiled from multiple sources",
+      "focus": "Off-Campus Internships, Summer Internships 2026, India",
+      "total_companies": 40,
+      "total_job_portals": 18,
+      "key_statistic": "Internship postings in India increased by 103% over last 3 years"
+    },
+  
+    "key_insights": [
+      "Most students miss opportunities not due to lack of skills, but timing",
+      "Companies have fixed hiring windows",
+      "Missing windows means missing opportunities regardless of referrals",
+      "November, December, January see significant increase in hiring"
+    ],
+  
+    "companies": [
+      {
+        "id": 1,
+        "name": "Trilogy Innovations",
+        "month": "January",
+        "website": "https://innovations.trilogy.com",
+        "apply_link": "https://tinyurl.com/Trilogy-Innovations-27",
+        "contact": "careers@trilogyinnovations.com",
+        "duration": "2 months",
+        "location": "Bangalore (Remote)",
+        "application_period": "January to September",
+        "stipend": {
+          "amount": 75000,
+          "currency": "INR",
+          "period": "month",
+          "additional_benefits": true
+        },
+        "eligibility": "B.Tech/M.Tech/BSC/MSC/BCA/MCA - 2026, 2027 batch",
+        "process": ["120-min technical test", "CCAT", "Technical interviews", "PCCAT"],
+        "category": "Startup"
+      },
+      {
+        "id": 2,
+        "name": "American Express",
+        "program_name": "Code Street",
+        "month": "January",
+        "website": "https://www.americanexpress.com/en-in/careers",
+        "careers_portal": "https://aexp.eightfold.ai",
+        "portal": "HackerEarth (when live)",
+        "target_audience": "FEMALE STUDENTS",
+        "requirements": "Technical degree (BE/B.Tech or similar)",
+        "application_period": "January to March",
+        "type": "Summer internship",
+        "stipend": {
+          "min": 35000,
+          "max": 70000,
+          "currency": "INR",
+          "period": "month",
+          "note": "Varies by location and role"
+        },
+        "eligibility": "Primarily 3rd year (sometimes 2nd or final year)",
+        "category": "MNC",
+        "gender_specific": "Female focused"
+      },
+      {
+        "id": 3,
+        "name": "Uber",
+        "program_name": "HackTag Hackathon",
+        "month": "January",
+        "website": "https://www.uber.com/in/en/careers/university/",
+        "apply_link": "https://unstop.com",
+        "timeline": "January to February",
+        "eligibility": "1st year to final year students (all branches)",
+        "stipend": {
+          "amount": 120000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "prizes": {
+          "total": 500000,
+          "first_place": 250000,
+          "second_place": 150000,
+          "third_place": 100000
+        },
+        "benefits": ["Mentorship cohort", "PPO/PPI opportunities"],
+        "rounds": ["Online quiz", "Coding challenge", "Prototype building", "Grand finale"],
+        "category": "Product Company"
+      },
+      {
+        "id": 4,
+        "name": "IIT Research Internships",
+        "month": "February",
+        "programs": {
+          "IIT_Bombay": {
+            "website": "https://ircc.iitb.ac.in",
+            "portal": "https://www.iitb.ac.in/en/internship"
+          },
+          "IIT_Madras": {
+            "website": "https://internship.iitm.ac.in"
+          },
+          "IIT_Kanpur_RISE": {
+            "website": "https://www.iitk.ac.in/rise"
+          },
+          "IIT_Roorkee_SPARK": {
+            "website": "https://spark.iitr.ac.in"
+          },
+          "IIT_Gandhinagar_SRIP": {
+            "website": "https://srip.iitgn.ac.in"
+          },
+          "IIT_Hyderabad": {
+            "website": "https://ocs.iith.ac.in"
+          },
+          "IIT_Bhubaneswar": {
+            "website": "https://www.iitbbs.ac.in"
+          },
+          "NPTEL_Winter": {
+            "website": "https://nptel.ac.in"
+          }
+        },
+        "target_audience": "UG or PG students with good academic records",
+        "eligibility": {
+          "UG": "3rd/4th year students",
+          "PG": "2nd year students"
+        },
+        "application_period": "February to March (varies by IIT)",
+        "focus": "Full-time research during summer break",
+        "stipend": "Varies by IIT and duration",
+        "accommodation": "Often provided",
+        "category": "Research"
+      },
+      {
+        "id": 5,
+        "name": "Flipkart",
+        "program_name": "Runway",
+        "month": "February",
+        "website": "https://www.flipkartcareers.com/campus",
+        "program_page": "https://www.flipkartcareers.com/flipkart/runway",
+        "apply_via": "Campus portal or Unstop",
+        "target_audience": "FEMALE STUDENTS ONLY",
+        "eligibility": "2nd or 3rd year B.Tech/BE students (any branch)",
+        "application_period": "February-March",
+        "stipend": "Not specified",
+        "category": "E-commerce",
+        "gender_specific": "Female only"
+      },
+      {
+        "id": 6,
+        "name": "Walmart Global Tech",
+        "program_name": "Code Hers",
+        "month": "March",
+        "apply_link": "https://unstop.com/competitions/codehers",
+        "website": "https://careers.walmart.com",
+        "timeline": "March",
+        "eligibility": {
+          "BTech_BE": "3rd/4th year students",
+          "ME_MTech": "2nd year students",
+          "minimum_cgpa": "7+",
+          "note": "1st and 2nd year NOT eligible"
+        },
+        "stipend": {
+          "min": 100000,
+          "max": 110000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "benefits": ["PPO opportunities", "PPI opportunities"],
+        "deadline": "Mid-February to mid-March",
+        "target": "Women coders only",
+        "category": "MNC",
+        "gender_specific": "Female only"
+      },
+      {
+        "id": 7,
+        "name": "JusPay",
+        "month": "March",
+        "website": "https://juspay.in/careers",
+        "eligibility": "3rd/4th year BE/B.Tech students",
+        "application_period": "Starts in March",
+        "stipend": {
+          "amount": 40000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "gender": "Open to all",
+        "category": "FinTech"
+      },
+      {
+        "id": 8,
+        "name": "Google",
+        "program_name": "Summer of Code (GSoC)",
+        "month": "March",
+        "website": "https://summerofcode.withgoogle.com",
+        "stipends_info": "https://developers.google.com/open-source/gsoc/help/student-stipends",
+        "timeline_link": "https://developers.google.com/open-source/gsoc/timeline",
+        "duration": "12 weeks",
+        "type": "Open source contribution",
+        "stipend": {
+          "min": 3000,
+          "max": 6000,
+          "currency": "USD",
+          "payment_structure": "Two parts based on evaluations"
+        },
+        "eligibility": {
+          "age": "18+ years old",
+          "level": "Beginners welcome",
+          "advantage": "Experience in particular technology"
+        },
+        "restrictions": "Available in most countries, some regions restricted",
+        "timeline_2026": {
+          "discuss_ideas": "February 27 - March 24",
+          "application_begins": "March 24",
+          "application_deadline": "April 8",
+          "projects_announced": "May",
+          "coding_period": "May-August"
+        },
+        "category": "Open Source"
+      },
+      {
+        "id": 9,
+        "name": "Microsoft",
+        "program_name": "Engage",
+        "month": "May",
+        "website": "https://careers.microsoft.com/students",
+        "apply_link": "https://careers.microsoft.com/v2/global/en/universityinternship",
+        "frequency": "Not every year",
+        "timeline": "May to June",
+        "target_audience": "2nd year students (B.Tech/BE)",
+        "type": "Full-time internship",
+        "requirements": "6+ CGPA",
+        "stipend": "Competitive",
+        "competition": "Highly competitive",
+        "ppo_probability": "High",
+        "duration": "4 weeks mentorship + potential 12-week internship",
+        "note": "Check website for 2026 confirmation",
+        "category": "MNC"
+      },
+      {
+        "id": 10,
+        "name": "Flipkart",
+        "program_name": "Grid",
+        "month": "May",
+        "website": "https://www.flipkartcareers.com/flipkart/grid",
+        "apply_link": "https://unstop.com",
+        "portal": "https://mycareernet.in",
+        "timeline": "May or June (varies by year)",
+        "eligibility": "Pre-final or final year (B.Tech/BE/M.Tech/MS)",
+        "stipend": {
+          "amount": 100000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "benefits": ["Access to exclusive Flipkart events"],
+        "prize_pool": 600000,
+        "gender": "Open to all",
+        "package": "Up to 32 LPA for full-time conversion",
+        "category": "E-commerce"
+      },
+      {
+        "id": 11,
+        "name": "Cisco",
+        "program_name": "Ideathon",
+        "month": "June",
+        "website": "https://www.netacad.com",
+        "careers": "https://jobs.cisco.com",
+        "organizer": "Cisco Networking Academy",
+        "registration": "Starts in June",
+        "internship_duration": "January to July of next year",
+        "ppo": "May be offered to final year students based on performance",
+        "category": "MNC"
+      },
+      {
+        "id": 12,
+        "name": "Goldman Sachs",
+        "month": "July",
+        "website": "https://www.goldmansachs.com/careers",
+        "application_period": "Starts in July",
+        "target_audience": "Undergraduate students",
+        "stipend": {
+          "amount": 60000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "ppo_probability": "Very high",
+        "locations": ["Bangalore", "Mumbai", "Hyderabad"],
+        "category": "Investment Banking"
+      },
+      {
+        "id": 13,
+        "name": "D.E. Shaw",
+        "program_name": "Ascent",
+        "month": "July",
+        "website": "https://www.deshawindia.com/careers",
+        "timeline": "July to August",
+        "target_audience": "FEMALE STUDENTS ONLY",
+        "eligibility": {
+          "BTech_BE": "2nd or 3rd year",
+          "Dual_Degree": "3rd or 4th year",
+          "MTech_MS": "1st year"
+        },
+        "purpose": "Increase female participation in tech",
+        "stipend": {
+          "amount": 50000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "Quant/Finance",
+        "gender_specific": "Female only"
+      },
+      {
+        "id": 14,
+        "name": "Myntra",
+        "program_name": "Hacker Ramp (WeForShe 2025)",
+        "month": "August",
+        "website": "https://careers.myntra.com",
+        "apply_via": "Unstop or company portal",
+        "initiative": "W for She",
+        "focus": "Women in tech",
+        "timeline": "Around August 27th",
+        "format": "Hackathon with multiple phases",
+        "process": ["Ideation phase", "Application submission", "Multiple rounds", "Grand finale"],
+        "winners_announcement": "September",
+        "cash_prize": 460000,
+        "category": "E-commerce",
+        "gender_specific": "Female only"
+      },
+      {
+        "id": 15,
+        "name": "JP Morgan Chase",
+        "program_name": "Code for Good",
+        "month": "September",
+        "website": "https://careers.jpmorgan.com/us/en/students/programs/code-for-good",
+        "info_link": "https://www.jpmorganchase.com/careers/programs/code-for-good",
+        "format": "24-hour hackathon",
+        "timeline": "September to October",
+        "stipend": {
+          "amount": 75000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "eligibility": {
+          "cgpa": "7.0 or 70%+ marks",
+          "skills": "Strong teamwork and programming skills",
+          "degree": "Undergraduate or graduate"
+        },
+        "locations": ["Hyderabad", "Bangalore", "Mumbai"],
+        "process": ["Online assessment", "HireVue interviews", "On-site hackathon"],
+        "category": "Investment Banking"
+      },
+      {
+        "id": 16,
+        "name": "Google",
+        "program_name": "SDE Internship Summer 2026",
+        "month": "October",
+        "website": "https://careers.google.com/students",
+        "apply_link": "https://www.google.com/about/careers/applications/jobs/results/?q=intern",
+        "application_period": "October-November 2025",
+        "type": "Summer internship 2026",
+        "stipend": {
+          "min": 100000,
+          "max": 120000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "eligibility": {
+          "degree": "Bachelor's, Master's, or PhD in CS or related fields",
+          "experience": "Hands-on programming required",
+          "skills": "Strong DSA skills necessary"
+        },
+        "locations": ["Bangalore", "Hyderabad", "Gurgaon"],
+        "category": "Product Company"
+      },
+      {
+        "id": 17,
+        "name": "Morgan Stanley",
+        "month": "October",
+        "website": "https://www.morganstanley.com/careers",
+        "apply_via": "Campus portal",
+        "timeline": "October to December",
+        "target_audience": "3rd/4th year students",
+        "stipend": {
+          "amount": 50000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "locations": ["Mumbai", "Bangalore"],
+        "category": "Investment Banking"
+      },
+      {
+        "id": 18,
+        "name": "Intuit",
+        "month": "November",
+        "website": "https://www.intuit.com/careers/students",
+        "application_period": "Opens in November",
+        "eligibility": "3rd or 4th year students",
+        "stipend": {
+          "amount": 100000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "locations": ["Bangalore"],
+        "category": "FinTech"
+      },
+      {
+        "id": 19,
+        "name": "Google",
+        "program_name": "STEP Internship",
+        "month": "December",
+        "website": "https://buildyourfuture.withgoogle.com/programs/step",
+        "info_link": "https://careers.google.com/students",
+        "application_period": "November to mid-December",
+        "target_audience": {
+          "India": "FEMALE STUDENTS ONLY",
+          "Outside_India": "Open to all"
+        },
+        "eligibility": "1st or 2nd year students",
+        "requirements": ["Basic programming knowledge", "Technical interviews conducted"],
+        "duration": "10-12 weeks (May to July/August)",
+        "locations": ["Bengaluru", "Hyderabad", "Pune"],
+        "stipend": {
+          "amount": 100000,
+          "currency": "INR",
+          "period": "month",
+          "note": "Exceeding ₹1 lakh per month"
+        },
+        "note": "Program status uncertain for 2026; regular SWE internship confirmed",
+        "category": "Product Company",
+        "gender_specific": "Female only (India)"
+      },
+      {
+        "id": 20,
+        "name": "Amazon",
+        "program_name": "SDE Internship",
+        "website": "https://www.amazon.jobs/en/teams/internships",
+        "apply_link": "https://amazon.jobs",
+        "batch": [2026, 2027],
+        "locations": ["Bangalore", "Hyderabad", "Chennai", "Pune", "Delhi", "Mumbai"],
+        "duration": "8-12 weeks",
+        "stipend": {
+          "min": 80000,
+          "max": 100000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "roles": ["SDE Intern", "Applied Scientist Intern"],
+        "requirements": ["Strong DSA", "Java/C++/Python proficiency"],
+        "ppo": "High conversion rate",
+        "category": "E-commerce"
+      },
+      {
+        "id": 21,
+        "name": "Meta (Facebook)",
+        "website": "https://www.metacareers.com/students",
+        "roles": ["Software Engineering", "ML", "Product Design", "Data Analytics"],
+        "locations": "Limited India positions (mostly US)",
+        "application": "Opens late 2025",
+        "stipend": "Competitive (USD-based for US locations)",
+        "category": "Product Company"
+      },
+      {
+        "id": 22,
+        "name": "Microsoft India",
+        "program_name": "General Internship",
+        "website": "https://careers.microsoft.com/students",
+        "india_specific": "https://www.microsoft.com/en-in/msidc/internship",
+        "roles": ["SDE", "PM", "Data Science"],
+        "locations": ["Hyderabad", "Bangalore", "Noida"],
+        "application": "Rolling basis",
+        "stipend": {
+          "min": 80000,
+          "max": 100000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "MNC"
+      },
+      {
+        "id": 23,
+        "name": "Adobe",
+        "website": "https://careers.adobe.com/students",
+        "roles": ["Solutions Consulting", "Engineering", "Product Management"],
+        "locations": ["Bangalore", "Noida"],
+        "duration": "10-12 weeks",
+        "stipend": {
+          "min": 60000,
+          "max": 90000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "application": "Opens June-August 2025",
+        "category": "Product Company"
+      },
+      {
+        "id": 24,
+        "name": "Salesforce",
+        "website": "https://www.salesforce.com/company/careers/university-recruiting",
+        "apply_link": "https://careers.salesforce.com",
+        "roles": ["Software Engineer", "Data Science", "Product Management"],
+        "location": "Hyderabad",
+        "duration": "12 weeks (Summer 2026)",
+        "eligibility": "Graduating December 2026 or later",
+        "requirements": ["Strong CS fundamentals", "Java/JavaScript proficiency"],
+        "benefits": "Relocation assistance provided",
+        "category": "CRM/Cloud"
+      },
+      {
+        "id": 25,
+        "name": "Oracle",
+        "website": "https://www.oracle.com/corporate/careers/students-grads",
+        "roles": ["Software Development", "Cloud Engineering", "Database"],
+        "locations": ["Bangalore", "Hyderabad"],
+        "duration": "6 months typical",
+        "stipend": {
+          "min": 30000,
+          "max": 50000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "MNC"
+      },
+      {
+        "id": 26,
+        "name": "Apple",
+        "website": "https://www.apple.com/careers/in/students.html",
+        "apply_link": "https://jobs.apple.com",
+        "note": "Limited India positions, mostly abroad",
+        "duration": "3 months to September 30th 2026",
+        "competition": "Very competitive",
+        "focus": "Primarily for US/Europe locations",
+        "category": "Product Company"
+      },
+      {
+        "id": 27,
+        "name": "Qualcomm",
+        "website": "https://www.qualcomm.com/company/careers/students",
+        "locations": ["Bangalore", "Hyderabad"],
+        "roles": ["Wireless Engineering", "Software Development"],
+        "stipend": {
+          "min": 50000,
+          "max": 70000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "application": "July-September for next year",
+        "category": "Hardware/Chipset"
+      },
+      {
+        "id": 28,
+        "name": "Texas Instruments",
+        "website": "https://careers.ti.com/students",
+        "location": "Bangalore",
+        "roles": ["Software", "Hardware", "Analog Design"],
+        "duration": "6 months (Jan-June or July-Dec)",
+        "application": "September-November",
+        "category": "Semiconductor"
+      },
+      {
+        "id": 29,
+        "name": "PayPal",
+        "website": "https://careers.pypl.com/students",
+        "locations": ["Bangalore", "Chennai"],
+        "roles": ["Full Stack Development", "Backend Engineering"],
+        "duration": "6 months",
+        "stipend": {
+          "min": 60000,
+          "max": 80000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "FinTech"
+      },
+      {
+        "id": 30,
+        "name": "NVIDIA",
+        "website": "https://www.nvidia.com/en-in/about-nvidia/careers",
+        "locations": ["Bangalore", "Pune"],
+        "roles": ["GPU Programming", "AI/ML", "Graphics"],
+        "competition": "Very competitive, research-oriented",
+        "stipend": {
+          "min": 70000,
+          "max": 100000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "GPU/AI"
+      },
+      {
+        "id": 31,
+        "name": "Samsung",
+        "program_name": "PRISM",
+        "website": "https://www.samsung.com/in/about-us/careers",
+        "program_description": "Innovation program for students",
+        "duration": "6 months",
+        "locations": ["Bangalore", "Noida"],
+        "stipend": {
+          "min": 25000,
+          "max": 40000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "application": "January-March",
+        "category": "Electronics/Hardware"
+      },
+      {
+        "id": 32,
+        "name": "Intel",
+        "website": "https://jobs.intel.com/students",
+        "locations": ["Bangalore"],
+        "roles": ["Software Engineering", "Chip Design", "Validation"],
+        "duration": "6 months",
+        "application": "Rolling",
+        "category": "Semiconductor"
+      },
+      {
+        "id": 33,
+        "name": "IBM",
+        "website": "https://www.ibm.com/employment/entrylevel",
+        "locations": ["Bangalore", "Pune", "Delhi"],
+        "roles": ["Software Development", "Cloud", "AI/ML"],
+        "duration": "3-6 months",
+        "stipend": {
+          "min": 20000,
+          "max": 40000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "MNC"
+      },
+      {
+        "id": 34,
+        "name": "Accenture",
+        "website": "https://www.accenture.com/in-en/careers/jobsearch",
+        "locations": "Multiple cities",
+        "roles": ["Technology Consulting", "Software Development"],
+        "application": "Via campus hiring primarily",
+        "category": "Consulting"
+      },
+      {
+        "id": 35,
+        "name": "Directi (Zeta, Flock, Ringo)",
+        "website": "https://www.directi.com/careers",
+        "zeta_link": "https://www.zeta.tech/in/careers",
+        "locations": ["Bangalore", "Mumbai"],
+        "roles": ["Full-stack Development"],
+        "stipend": {
+          "min": 50000,
+          "max": 80000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "Product Company"
+      },
+      {
+        "id": 36,
+        "name": "Arcesium",
+        "website": "https://www.arcesium.com/careers",
+        "locations": ["Bangalore", "Hyderabad"],
+        "roles": ["Software Engineering (finance tech focus)"],
+        "stipend": {
+          "min": 70000,
+          "max": 90000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "selection": "Very selective",
+        "category": "FinTech"
+      },
+      {
+        "id": 37,
+        "name": "Rubrik",
+        "website": "https://www.rubrik.com/careers",
+        "location": "Bangalore",
+        "roles": ["Cloud Engineering", "Software Development"],
+        "stipend": {
+          "min": 60000,
+          "max": 80000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "Cloud Storage"
+      },
+      {
+        "id": 38,
+        "name": "Cohesity",
+        "website": "https://www.cohesity.com/company/careers",
+        "location": "Bangalore",
+        "roles": ["Software Engineering", "Cloud"],
+        "duration": "6 months",
+        "category": "Cloud Storage"
+      },
+      {
+        "id": 39,
+        "name": "Druva",
+        "website": "https://www.druva.com/careers",
+        "location": "Pune",
+        "roles": ["Cloud Development", "SaaS"],
+        "stipend": {
+          "min": 40000,
+          "max": 60000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "Cloud Backup"
+      },
+      {
+        "id": 40,
+        "name": "Visa",
+        "website": "https://usa.visa.com/careers/students-and-recent-graduates.html",
+        "location": "Bangalore",
+        "roles": ["Software Engineering", "Data Science"],
+        "stipend": {
+          "min": 60000,
+          "max": 80000,
+          "currency": "INR",
+          "period": "month"
+        },
+        "category": "FinTech"
+      }
+    ],
+  
+    "job_portals": [
+      {
+        "id": 1,
+        "name": "Internshala",
+        "website": "https://internshala.com",
+        "description": "India's #1 internship platform",
+        "features": [
+          "120,000+ paid internships and jobs",
+          "AI-powered resume builder",
+          "Training and placement courses",
+          "28 lakh+ placements",
+          "Mobile app available"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Unstop (formerly Dare2Compete)",
+        "website": "https://unstop.com",
+        "description": "Hackathons, competitions, hiring challenges",
+        "features": [
+          "27,000+ internship openings",
+          "6 million+ student community",
+          "Campus hiring platform",
+          "Company-specific challenges"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "LinkedIn",
+        "website": "https://www.linkedin.com/jobs",
+        "description": "Professional networking + job search",
+        "features": [
+          "Filter by Internship under Experience Level",
+          "Direct company applications",
+          "Alumni connections helpful"
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Wellfound (AngelList)",
+        "website": "https://wellfound.com",
+        "description": "Startup internships",
+        "features": [
+          "Direct founder contact",
+          "Equity + stipend options",
+          "Tech-focused roles"
+        ]
+      },
+      {
+        "id": 5,
+        "name": "LetsIntern",
+        "website": "https://www.letsintern.com",
+        "description": "Verified internships",
+        "features": [
+          "Work-from-home options",
+          "Certificate provided",
+          "Growing platform"
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Twenty19 (by FACE Prep)",
+        "website": "https://www.twenty19.com",
+        "description": "Tech internships focus",
+        "features": [
+          "Assessment-based shortlisting",
+          "Product-based companies"
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Indeed India",
+        "website": "https://www.indeed.co.in",
+        "description": "Job search engine",
+        "features": [
+          "Filter by Internship",
+          "Salary estimates",
+          "Company reviews",
+          "Resume upload"
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Naukri Campus",
+        "website": "https://www.naukri.com/campus-recruitment",
+        "description": "Fresher + internship focused",
+        "features": [
+          "Campus hiring drives",
+          "Top company listings"
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Glassdoor",
+        "website": "https://www.glassdoor.co.in",
+        "description": "Company insights platform",
+        "features": [
+          "Internship listings",
+          "Company reviews & salaries",
+          "Interview experiences"
+        ]
+      },
+      {
+        "id": 10,
+        "name": "GitHub Jobs",
+        "website": "https://jobs.github.com",
+        "description": "Developer-focused internships",
+        "features": [
+          "Remote opportunities",
+          "Open source projects"
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Hirect",
+        "website": "https://hirect.in",
+        "description": "Direct hiring platform",
+        "features": [
+          "Direct chat with hiring managers",
+          "No middlemen",
+          "Startup focus"
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Instahyre",
+        "website": "https://www.instahyre.com",
+        "description": "Tech job focus",
+        "features": [
+          "Curated opportunities",
+          "Direct company connect"
+        ]
+      },
+      {
+        "id": 13,
+        "name": "CutShort",
+        "website": "https://cutshort.io",
+        "description": "Tech hiring platform",
+        "features": [
+          "Video profiles",
+          "Startup internships"
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Foundit (formerly Monster India)",
+        "website": "https://www.foundit.in",
+        "description": "Traditional job portal",
+        "features": [
+          "Internship section",
+          "Resume services",
+          "Career advice"
+        ]
+      },
+      {
+        "id": 15,
+        "name": "HackerRank Jobs",
+        "website": "https://www.hackerrank.com/jobs",
+        "description": "Coding skill-based matching",
+        "features": [
+          "Tech company internships",
+          "Assessment integration"
+        ]
+      },
+      {
+        "id": 16,
+        "name": "HackerEarth",
+        "website": "https://www.hackerearth.com/challenges",
+        "description": "Hiring challenges platform",
+        "features": [
+          "Company hackathons",
+          "Direct recruitment"
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Codeforces Jobs",
+        "website": "https://codeforces.com/jobs",
+        "description": "Competitive programming community",
+        "features": [
+          "Tech internships"
+        ]
+      },
+      {
+        "id": 18,
+        "name": "InternFreak",
+        "website": "https://internfreak.co",
+        "description": "Internship aggregator",
+        "features": [
+          "Off-campus drives",
+          "Batch-specific filtering"
+        ]
+      }
+    ],
+  
+    "month_wise_calendar": {
+      "January": ["Trilogy Innovations", "American Express Code Street", "Uber HackTag"],
+      "February": ["IIT Research Internships", "Flipkart Runway"],
+      "March": ["Walmart Code Hers", "JusPay", "Google Summer of Code"],
+      "April": ["Light month - Focus on DSA practice and building projects"],
+      "May": ["Microsoft Engage", "Flipkart Grid"],
+      "June": ["Cisco Ideathon"],
+      "July": ["Goldman Sachs", "D.E. Shaw Ascent"],
+      "August": ["Myntra Hacker Ramp WeForShe"],
+      "September": ["JP Morgan Code for Good"],
+      "October": ["Google SDE Internship", "Morgan Stanley"],
+      "November": ["Intuit", "Google STEP opens"],
+      "December": ["Google STEP deadline mid-December"]
+    },
+  
+    "female_only_programs": [
+      {
+        "name": "American Express Code Street",
+        "period": "January-March",
+        "link": "Check HackerEarth/Unstop"
+      },
+      {
+        "name": "Flipkart Runway",
+        "period": "February-March",
+        "link": "https://www.flipkartcareers.com/flipkart/runway"
+      },
+      {
+        "name": "Walmart Code Hers",
+        "period": "March",
+        "link": "https://unstop.com/competitions/codehers"
+      },
+      {
+        "name": "D.E. Shaw Ascent",
+        "period": "July-August",
+        "link": "https://www.deshawindia.com/careers"
+      },
+      {
+        "name": "Myntra Hacker Ramp WeForShe",
+        "period": "August",
+        "link": "Check Unstop"
+      },
+      {
+        "name": "Google STEP India",
+        "period": "November-December",
+        "link": "https://buildyourfuture.withgoogle.com/programs/step",
+        "note": "Female only in India, open to all outside India"
+      }
+    ],
+  
+    "highest_stipend_programs": [
+      {
+        "rank": 1,
+        "company": "Uber HackTag",
+        "stipend": "₹1.2 lakh/month + ₹5 lakh prize pool"
+      },
+      {
+        "rank": 2,
+        "company": "Google SDE",
+        "stipend": "₹1-1.2 lakh/month"
+      },
+      {
+        "rank": 3,
+        "company": "Intuit",
+        "stipend": "₹1 lakh/month"
+      },
+      {
+        "rank": 4,
+        "company": "Google STEP",
+        "stipend": "₹1 lakh+/month"
+      },
+      {
+        "rank": 5,
+        "company": "Walmart Code Hers",
+        "stipend": "₹1-1.1 lakh/month"
+      },
+      {
+        "rank": 6,
+        "company": "Flipkart Grid",
+        "stipend": "₹1 lakh/month"
+      },
+      {
+        "rank": 7,
+        "company": "Amazon SDE",
+        "stipend": "₹80,000-1 lakh/month"
+      },
+      {
+        "rank": 8,
+        "company": "Microsoft",
+        "stipend": "₹80,000-1 lakh/month"
+      },
+      {
+        "rank": 9,
+        "company": "NVIDIA",
+        "stipend": "₹70,000-1 lakh/month"
+      }
+    ],
+  
+    "high_ppo_programs": [
+      {
+        "company": "Uber HackTag",
+        "benefits": "Mentorship + PPO/PPI"
+      },
+      {
+        "company": "Walmart Code Hers",
+        "benefits": "PPO based on performance"
+      },
+      {
+        "company": "Microsoft Engage",
+        "benefits": "High PPO probability"
+      },
+      {
+        "company": "JP Morgan Code for Good",
+        "benefits": "Conversion opportunities"
+      },
+      {
+        "company": "Cisco Ideathon",
+        "benefits": "Final year students PPO"
+      },
+      {
+        "company": "Goldman Sachs",
+        "benefits": "Very high PPO rate"
+      },
+      {
+        "company": "Amazon SDE",
+        "benefits": "High conversion rate"
+      },
+      {
+        "company": "Google Internships",
+        "benefits": "Strong performance → FTE"
+      }
+    ],
+  
+    "preparation_requirements": {
+      "resume": {
+        "format": "1-page ATS-friendly",
+        "sections": ["Education", "Skills", "Projects", "Experience"],
+        "tips": ["Quantify achievements with numbers", "No spelling/grammar errors", "PDF format only"]
+      },
+      "projects": {
+        "minimum": "2-3 projects",
+        "requirements": [
+          "GitHub repositories with proper README",
+          "Live deployment links (if web projects)",
+          "Tech stack clearly mentioned",
+          "Problem-solving focus",
+          "Clean and commented code"
+        ]
+      },
+      "dsa": {
+        "platform": "LeetCode",
+        "problems": "150-200 problems (Easy/Medium)",
+        "topics": ["Arrays", "Strings", "Linked Lists", "Trees", "Graphs", "DP"],
+        "practice": ["Company-specific practice", "Mock interviews"]
+      },
+      "technical_fundamentals": [
+        "OOP concepts",
+        "DBMS (SQL queries, normalization)",
+        "Operating Systems (processes, threads, memory)",
+        "Computer Networks (basics)",
+        "System Design (basics for senior roles)"
+      ],
+      "soft_skills": [
+        "Communication skills",
+        "Problem-solving approach",
+        "Teamwork examples",
+        "Leadership experiences"
+      ],
+      "github_profile": [
+        "Active contributions",
+        "Open source participation (optional but beneficial)",
+        "Organized repositories"
+      ],
+      "linkedin_profile": [
+        "Professional photo",
+        "Complete profile (100%)",
+        "Connect with seniors/alumni",
+        "Engage with tech content"
+      ]
+    },
+  
+    "application_strategy": {
+      "fixed_hiring_windows": {
+        "advice": "Companies have specific timelines - mark your calendar",
+        "warning": "Missing windows = missing opportunity regardless of referrals",
+        "action": "Set reminders 1 week before application opens"
+      },
+      "platform_restrictions": {
+        "limitation": "Can't apply more than twice in a month or thrice in 3 months",
+        "strategy": "Apply strategically to companies matching your profile",
+        "warning": "Don't waste applications on mismatched roles"
+      },
+      "referrals": {
+        "importance": "Resumes without referrals often don't reach recruiters",
+        "action": ["Connect with employees on LinkedIn", "Alumni networks are valuable"]
+      },
+      "timing": {
+        "peak_months": "November, December, January",
+        "major_applications": "August-October",
+        "preparation": "Must be done BEFOREHAND"
+      },
+      "early_application": {
+        "window": "Apply within first 48 hours of opening",
+        "reason": "Rolling basis selections in many companies",
+        "impact": "Later applications face stiffer competition"
+      },
+      "multiple_applications": {
+        "minimum": "15-20 companies",
+        "strategy": "Tier-1, Tier-2, Tier-3 company mix",
+        "warning": "Don't put all eggs in one basket"
+      },
+      "follow_up": {
+        "tracking": "Track all applications in spreadsheet",
+        "timing": "Follow up after 1-2 weeks",
+        "networking": "Connect with recruiters on LinkedIn"
+      }
+    },
+  
+    "preparation_timeline_2026": {
+      "November_2025": {
+        "actions": [
+          "Apply immediately: Google SDE, Morgan Stanley, Intuit",
+          "Keep checking: Google STEP (mid-December closing)",
+          "Prepare for interviews if shortlisted"
+        ]
+      },
+      "December_2025": {
+        "actions": [
+          "Last chance: Google STEP applications",
+          "DSA revision for January opportunities",
+          "Build final projects for resume"
+        ]
+      },
+      "January_2026": {
+        "actions": [
+          "Apply: Trilogy, Amex Code Street, Uber HackTag",
+          "Network: Connect with employees for referrals",
+          "Practice mock interviews"
+        ]
+      },
+      "February_2026": {
+        "actions": [
+          "Apply: IIT internships, Flipkart Runway",
+          "Focus: Project demonstrations ready",
+          "Continue applying to open positions"
+        ]
+      },
+      "March_2026": {
+        "actions": [
+          "Apply: Walmart Code Hers, JusPay, GSoC",
+          "Peak application season continues",
+          "Prepare for summer internship start"
+        ]
+      },
+      "April_2026": {
+        "actions": [
+          "Light month: Focus on skill building",
+          "DSA intensive practice",
+          "Wait for GSoC results"
+        ]
+      }
+    },
+  
+    "recommended_resources": {
+      "coding_practice": [
+        {
+          "name": "LeetCode",
+          "url": "https://leetcode.com"
+        },
+        {
+          "name": "GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org"
+        },
+        {
+          "name": "InterviewBit",
+          "url": "https://www.interviewbit.com"
+        },
+        {
+          "name": "HackerRank",
+          "url": "https://www.hackerrank.com"
+        },
+        {
+          "name": "CodeChef",
+          "url": "https://www.codechef.com"
+        },
+        {
+          "name": "Codeforces",
+          "url": "https://codeforces.com"
+        }
+      ],
+      "resume_building": [
+        {
+          "name": "Overleaf (LaTeX)",
+          "url": "https://www.overleaf.com"
+        },
+        {
+          "name": "Canva",
+          "url": "https://www.canva.com"
+        },
+        {
+          "name": "Resume.io",
+          "url": "https://resume.io"
+        },
+        {
+          "name": "Internshala Resume Builder",
+          "url": "https://internshala.com"
+        }
+      ],
+      "interview_prep": [
+        {
+          "name": "Pramp (Mock Interviews)",
+          "url": "https://www.pramp.com"
+        },
+        {
+          "name": "InterviewCake",
+          "url": "https://www.interviewcake.com"
+        },
+        {
+          "name": "System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer"
+        }
+      ],
+      "learning_platforms": [
+        {
+          "name": "Coursera",
+          "url": "https://www.coursera.org"
+        },
+        {
+          "name": "Udemy",
+          "url": "https://www.udemy.com"
+        },
+        {
+          "name": "FreeCodeCamp",
+          "url": "https://www.freecodecamp.org"
+        }
+      ]
+    },
+  
+    "final_tips": [
+      "Start preparing NOW - don't wait for applications to open",
+      "Quality over quantity - focus on solid projects, not many weak ones",
+      "Network actively - LinkedIn connections can lead to referrals",
+      "Apply early - first 48 hours have highest visibility",
+      "Track everything - maintain application spreadsheet",
+      "Stay consistent - daily DSA practice (1-2 problems minimum)",
+      "Build in public - showcase projects on GitHub/LinkedIn",
+      "Learn from rejections - each interview is practice",
+      "Stay updated - follow company careers pages",
+      "Be persistent - success rate is often 5-10%, so apply to many"
+    ],
+  
+    "disclaimer": [
+      "Timelines and stipends are approximate based on previous years",
+      "Always verify on official company websites",
+      "Application deadlines can change",
+      "Some programs may not run every year",
+      "Stipends may vary based on location and role",
+      "Information compiled as of November 2025",
+      "Check official sources for most current information"
+    ]
+  }
+  

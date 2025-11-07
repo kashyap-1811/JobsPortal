@@ -1,0 +1,1253 @@
+{
+  "metadata": {
+    "title": "Top 50 Indian Companies for Internships 2026",
+    "description": "Curated list of top 50 companies offering internships across India",
+    "last_updated": "November 2025",
+    "total_companies": 50,
+    "data_sources": [
+      "Off-campus internships",
+      "City-wise companies",
+      "Ahmedabad startups"
+    ],
+    "currency": "INR",
+    "period": "Monthly stipend"
+  },
+  "companies": [
+    {
+      "name": "Google India",
+      "category": "Product Company",
+      "description": "Product Company - Leading company in Bangalore (Bengaluru)",
+      "locations": [
+        "Bangalore (Bengaluru)"
+      ],
+      "stipend": {
+        "min": 100000,
+        "max": 120000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.google.com",
+      "careers_page": "https://careers.google.com",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Uber India",
+      "category": "Ride-sharing",
+      "description": "Ride-sharing - Leading company in Bangalore (Bengaluru)",
+      "locations": [
+        "Bangalore (Bengaluru)"
+      ],
+      "stipend": {
+        "min": 80000,
+        "max": 120000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.uber.com/careers",
+      "careers_page": "https://www.uber.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Google Hyderabad",
+      "category": "Product Company",
+      "description": "Product Company - Leading company in Hyderabad",
+      "locations": [
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 100000,
+        "max": 120000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.google.com",
+      "careers_page": "https://careers.google.com",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Amazon India",
+      "category": "E-commerce & Cloud",
+      "description": "E-commerce & Cloud - Leading company in Bangalore (Bengaluru)",
+      "locations": [
+        "Bangalore (Bengaluru)"
+      ],
+      "stipend": {
+        "min": 80000,
+        "max": 100000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.amazon.jobs",
+      "careers_page": "https://www.amazon.jobs",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Microsoft IDC",
+      "category": "Product Company",
+      "description": "Product Company - Leading company in Hyderabad",
+      "locations": [
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 80000,
+        "max": 100000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.microsoft.com/careers",
+      "careers_page": "https://www.microsoft.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Adobe Noida",
+      "category": "Product Company",
+      "description": "Product Company - Leading company in Delhi/NCR",
+      "locations": [
+        "Delhi/NCR"
+      ],
+      "stipend": {
+        "min": 60000,
+        "max": 90000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.adobe.com",
+      "careers_page": "https://careers.adobe.com",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Zomato",
+      "category": "Food Delivery",
+      "description": "Food Delivery - Leading company in Delhi/NCR",
+      "locations": [
+        "Delhi/NCR"
+      ],
+      "stipend": {
+        "min": 40000,
+        "max": 70000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.zomato.com/careers",
+      "careers_page": "https://www.zomato.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Paytm",
+      "category": "FinTech",
+      "description": "FinTech - Leading company in Delhi/NCR",
+      "locations": [
+        "Delhi/NCR"
+      ],
+      "stipend": {
+        "min": 25000,
+        "max": 50000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://paytm.com/careers",
+      "careers_page": "https://paytm.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Infosys Pune",
+      "category": "IT Services",
+      "description": "IT Services - Leading company in Pune",
+      "locations": [
+        "Pune"
+      ],
+      "stipend": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.infosys.com/careers",
+      "careers_page": "https://www.infosys.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Persistent Systems",
+      "category": "Product Company",
+      "description": "Product Company - Leading company in Pune",
+      "locations": [
+        "Pune"
+      ],
+      "stipend": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.persistent.com/careers",
+      "careers_page": "https://www.persistent.com/careers",
+      "internship_programs": [
+        "Engineering Intern",
+        "Product Intern"
+      ],
+      "eligibility": "B.Tech/M.Tech/MBA students",
+      "duration": "2-6 months",
+      "application_period": "Year-round",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Trilogy Innovations",
+      "category": "Startup",
+      "description": "Trilogy Innovations offers excellent internship opportunities",
+      "locations": [
+        "Bangalore (Remote)"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://innovations.trilogy.com",
+      "careers_page": "https://tinyurl.com/Trilogy-Innovations-27",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech/BSC/MSC/BCA/MCA - 2026, 2027 batch",
+      "duration": "2 months",
+      "application_period": "January to September",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "American Express",
+      "category": "MNC",
+      "description": "Summer internship",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.americanexpress.com/en-in/careers",
+      "careers_page": "https://www.americanexpress.com/en-in/careers",
+      "internship_programs": [
+        "Code Street"
+      ],
+      "eligibility": "Primarily 3rd year (sometimes 2nd or final year)",
+      "duration": "2-6 months",
+      "application_period": "January to March",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Uber",
+      "category": "Product Company",
+      "description": "Uber offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.uber.com/in/en/careers/university/",
+      "careers_page": "https://unstop.com",
+      "internship_programs": [
+        "HackTag Hackathon"
+      ],
+      "eligibility": "1st year to final year students (all branches)",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "IIT Research Internships",
+      "category": "Research",
+      "description": "IIT Research Internships offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "",
+      "careers_page": "",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "{'UG': '3rd/4th year students', 'PG': '2nd year students'}",
+      "duration": "2-6 months",
+      "application_period": "February to March (varies by IIT)",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Flipkart",
+      "category": "E-commerce",
+      "description": "Flipkart offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.flipkartcareers.com/campus",
+      "careers_page": "https://www.flipkartcareers.com/campus",
+      "internship_programs": [
+        "Runway"
+      ],
+      "eligibility": "2nd or 3rd year B.Tech/BE students (any branch)",
+      "duration": "2-6 months",
+      "application_period": "February-March",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Walmart Global Tech",
+      "category": "MNC",
+      "description": "Walmart Global Tech offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.walmart.com",
+      "careers_page": "https://unstop.com/competitions/codehers",
+      "internship_programs": [
+        "Code Hers"
+      ],
+      "eligibility": "{'BTech_BE': '3rd/4th year students', 'ME_MTech': '2nd year students', 'minimum_cgpa': '7+', 'note': '1st and 2nd year NOT eligible'}",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "JusPay",
+      "category": "FinTech",
+      "description": "JusPay offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://juspay.in/careers",
+      "careers_page": "https://juspay.in/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "3rd/4th year BE/B.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Starts in March",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Google",
+      "category": "Open Source",
+      "description": "Open source contribution",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://summerofcode.withgoogle.com",
+      "careers_page": "https://summerofcode.withgoogle.com",
+      "internship_programs": [
+        "Summer of Code (GSoC)"
+      ],
+      "eligibility": "{'age': '18+ years old', 'level': 'Beginners welcome', 'advantage': 'Experience in particular technology'}",
+      "duration": "12 weeks",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Microsoft",
+      "category": "MNC",
+      "description": "Full-time internship",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.microsoft.com/students",
+      "careers_page": "https://careers.microsoft.com/v2/global/en/universityinternship",
+      "internship_programs": [
+        "Engage"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "4 weeks mentorship + potential 12-week internship",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Flipkart",
+      "category": "E-commerce",
+      "description": "Flipkart offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.flipkartcareers.com/flipkart/grid",
+      "careers_page": "https://unstop.com",
+      "internship_programs": [
+        "Grid"
+      ],
+      "eligibility": "Pre-final or final year (B.Tech/BE/M.Tech/MS)",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Cisco",
+      "category": "MNC",
+      "description": "Cisco offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.netacad.com",
+      "careers_page": "https://www.netacad.com",
+      "internship_programs": [
+        "Ideathon"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": "May be offered to final year students based on performance"
+    },
+    {
+      "name": "Goldman Sachs",
+      "category": "Investment Banking",
+      "description": "Goldman Sachs offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Mumbai",
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.goldmansachs.com/careers",
+      "careers_page": "https://www.goldmansachs.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Starts in July",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "D.E. Shaw",
+      "category": "Quant/Finance",
+      "description": "D.E. Shaw offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.deshawindia.com/careers",
+      "careers_page": "https://www.deshawindia.com/careers",
+      "internship_programs": [
+        "Ascent"
+      ],
+      "eligibility": "{'BTech_BE': '2nd or 3rd year', 'Dual_Degree': '3rd or 4th year', 'MTech_MS': '1st year'}",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Myntra",
+      "category": "E-commerce",
+      "description": "Myntra offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.myntra.com",
+      "careers_page": "https://careers.myntra.com",
+      "internship_programs": [
+        "Hacker Ramp (WeForShe 2025)"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "JP Morgan Chase",
+      "category": "Investment Banking",
+      "description": "JP Morgan Chase offers excellent internship opportunities",
+      "locations": [
+        "Hyderabad",
+        "Bangalore",
+        "Mumbai"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.jpmorgan.com/us/en/students/programs/code-for-good",
+      "careers_page": "https://careers.jpmorgan.com/us/en/students/programs/code-for-good",
+      "internship_programs": [
+        "Code for Good"
+      ],
+      "eligibility": "{'cgpa': '7.0 or 70%+ marks', 'skills': 'Strong teamwork and programming skills', 'degree': 'Undergraduate or graduate'}",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Google",
+      "category": "Product Company",
+      "description": "Summer internship 2026",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Gurgaon"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.google.com/students",
+      "careers_page": "https://www.google.com/about/careers/applications/jobs/results/?q=intern",
+      "internship_programs": [
+        "SDE Internship Summer 2026"
+      ],
+      "eligibility": "{'degree': \"Bachelor's, Master's, or PhD in CS or related fields\", 'experience': 'Hands-on programming required', 'skills': 'Strong DSA skills necessary'}",
+      "duration": "2-6 months",
+      "application_period": "October-November 2025",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Morgan Stanley",
+      "category": "Investment Banking",
+      "description": "Morgan Stanley offers excellent internship opportunities",
+      "locations": [
+        "Mumbai",
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.morganstanley.com/careers",
+      "careers_page": "https://www.morganstanley.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Intuit",
+      "category": "FinTech",
+      "description": "Intuit offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.intuit.com/careers/students",
+      "careers_page": "https://www.intuit.com/careers/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "3rd or 4th year students",
+      "duration": "2-6 months",
+      "application_period": "Opens in November",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Google",
+      "category": "Product Company",
+      "description": "Google offers excellent internship opportunities",
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://buildyourfuture.withgoogle.com/programs/step",
+      "careers_page": "https://buildyourfuture.withgoogle.com/programs/step",
+      "internship_programs": [
+        "STEP Internship"
+      ],
+      "eligibility": "1st or 2nd year students",
+      "duration": "10-12 weeks (May to July/August)",
+      "application_period": "November to mid-December",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Amazon",
+      "category": "E-commerce",
+      "description": "Amazon offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Delhi",
+        "Mumbai"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.amazon.jobs/en/teams/internships",
+      "careers_page": "https://amazon.jobs",
+      "internship_programs": [
+        "SDE Internship"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "8-12 weeks",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": "High conversion rate"
+    },
+    {
+      "name": "Meta (Facebook)",
+      "category": "Product Company",
+      "description": "Meta (Facebook) offers excellent internship opportunities",
+      "locations": [
+        "Limited India positions (mostly US)"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.metacareers.com/students",
+      "careers_page": "https://www.metacareers.com/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Microsoft India",
+      "category": "MNC",
+      "description": "Microsoft India offers excellent internship opportunities",
+      "locations": [
+        "Hyderabad",
+        "Bangalore",
+        "Noida"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.microsoft.com/students",
+      "careers_page": "https://careers.microsoft.com/students",
+      "internship_programs": [
+        "General Internship"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Adobe",
+      "category": "Product Company",
+      "description": "Adobe offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Noida"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.adobe.com/students",
+      "careers_page": "https://careers.adobe.com/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "10-12 weeks",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Salesforce",
+      "category": "CRM/Cloud",
+      "description": "Salesforce offers excellent internship opportunities",
+      "locations": [
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.salesforce.com/company/careers/university-recruiting",
+      "careers_page": "https://careers.salesforce.com",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "Graduating December 2026 or later",
+      "duration": "12 weeks (Summer 2026)",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Oracle",
+      "category": "MNC",
+      "description": "Oracle offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.oracle.com/corporate/careers/students-grads",
+      "careers_page": "https://www.oracle.com/corporate/careers/students-grads",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months typical",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Apple",
+      "category": "Product Company",
+      "description": "Apple offers excellent internship opportunities",
+      "locations": [
+        "Multiple Locations"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.apple.com/careers/in/students.html",
+      "careers_page": "https://jobs.apple.com",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "3 months to September 30th 2026",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Qualcomm",
+      "category": "Hardware/Chipset",
+      "description": "Qualcomm offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.qualcomm.com/company/careers/students",
+      "careers_page": "https://www.qualcomm.com/company/careers/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Texas Instruments",
+      "category": "Semiconductor",
+      "description": "Texas Instruments offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.ti.com/students",
+      "careers_page": "https://careers.ti.com/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months (Jan-June or July-Dec)",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "PayPal",
+      "category": "FinTech",
+      "description": "PayPal offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Chennai"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://careers.pypl.com/students",
+      "careers_page": "https://careers.pypl.com/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "NVIDIA",
+      "category": "GPU/AI",
+      "description": "NVIDIA offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Pune"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.nvidia.com/en-in/about-nvidia/careers",
+      "careers_page": "https://www.nvidia.com/en-in/about-nvidia/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Samsung",
+      "category": "Electronics/Hardware",
+      "description": "Samsung offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Noida"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.samsung.com/in/about-us/careers",
+      "careers_page": "https://www.samsung.com/in/about-us/careers",
+      "internship_programs": [
+        "PRISM"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Intel",
+      "category": "Semiconductor",
+      "description": "Intel offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://jobs.intel.com/students",
+      "careers_page": "https://jobs.intel.com/students",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "IBM",
+      "category": "MNC",
+      "description": "IBM offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Pune",
+        "Delhi"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.ibm.com/employment/entrylevel",
+      "careers_page": "https://www.ibm.com/employment/entrylevel",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "3-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Accenture",
+      "category": "Consulting",
+      "description": "Accenture offers excellent internship opportunities",
+      "locations": [
+        "Multiple cities"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.accenture.com/in-en/careers/jobsearch",
+      "careers_page": "https://www.accenture.com/in-en/careers/jobsearch",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Directi (Zeta, Flock, Ringo)",
+      "category": "Product Company",
+      "description": "Directi (Zeta, Flock, Ringo) offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Mumbai"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.directi.com/careers",
+      "careers_page": "https://www.directi.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Arcesium",
+      "category": "FinTech",
+      "description": "Arcesium offers excellent internship opportunities",
+      "locations": [
+        "Bangalore",
+        "Hyderabad"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.arcesium.com/careers",
+      "careers_page": "https://www.arcesium.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Rubrik",
+      "category": "Cloud Storage",
+      "description": "Rubrik offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.rubrik.com/careers",
+      "careers_page": "https://www.rubrik.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Cohesity",
+      "category": "Cloud Storage",
+      "description": "Cohesity offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.cohesity.com/company/careers",
+      "careers_page": "https://www.cohesity.com/company/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Druva",
+      "category": "Cloud Backup",
+      "description": "Druva offers excellent internship opportunities",
+      "locations": [
+        "Pune"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://www.druva.com/careers",
+      "careers_page": "https://www.druva.com/careers",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    },
+    {
+      "name": "Visa",
+      "category": "FinTech",
+      "description": "Visa offers excellent internship opportunities",
+      "locations": [
+        "Bangalore"
+      ],
+      "stipend": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "month"
+      },
+      "website": "https://usa.visa.com/careers/students-and-recent-graduates.html",
+      "careers_page": "https://usa.visa.com/careers/students-and-recent-graduates.html",
+      "internship_programs": [
+        "Internship Program"
+      ],
+      "eligibility": "B.Tech/M.Tech students",
+      "duration": "2-6 months",
+      "application_period": "Check website for details",
+      "skills_required": [],
+      "ppo_available": false
+    }
+  ]
+}

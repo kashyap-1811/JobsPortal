@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top 50 Internships India · 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <header class="hero" id="top">
+      <nav class="nav">
+        <div class="nav__brand">
+          <span class="nav__logo">JP</span>
+          <div class="nav__title">
+            <h1>Top 50 Internships · 2026</h1>
+            <p>Curated list with stipend, programs, and direct links</p>
+          </div>
+        </div>
+        <button class="nav__toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#job-portals">Job Portals</a></li>
+          <li><a href="#all-companies">All Companies</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+        </ul>
+      </nav>
+      <div class="hero__content">
+        <div class="hero__badge">Updated for 2026</div>
+        <h2>Your curated hub for internships, city insights &amp; tiered companies</h2>
+        <p>
+          Built from verified datasets covering national hiring calendars, Ahmedabad tech
+          ecosystem, and city-wise breakdowns across India. Explore top opportunities with
+          smart filters, rich company cards, and actionable insights.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#all-companies">Browse Companies</a>
+        </div>
+        <div class="hero__stats" id="hero-stats"></div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="orb orb--one"></div>
+        <div class="orb orb--two"></div>
+        <div class="orb orb--three"></div>
+      </div>
+    </header>
+
+    <main>
+      <section id="overview" class="section section--padded">
+        <header class="section__header">
+          <span class="section__eyebrow">Dataset Snapshot</span>
+          <h3>Top 50 companies &amp; key details</h3>
+          <p>
+            Understand timelines, competition, and major takeaways before diving into specific
+            tiers or cities.
+          </p>
+        </header>
+        <div class="overview__grid">
+          <div class="card card--gradient" id="metadata-card"></div>
+          <div class="card card--glass">
+            <h4>Why this matters</h4>
+            <ul class="insights" id="insights-list"></ul>
+          </div>
+          <div class="card card--glass" id="timeline-card"></div>
+        </div>
+      </section>
+
+      <section id="job-portals" class="section section--dark">
+        <header class="section__header">
+          <span class="section__eyebrow">Trusted Sources</span>
+          <h3>Top job portals in India · 2026</h3>
+          <p>
+            Verified platforms across internships, campus roles, tech, startups, and experienced hiring. Compare
+            features, trust scores, and pick the right mix for your search.
+          </p>
+        </header>
+        <div class="portal-layout">
+          <div class="portal-grid" id="portal-grid"></div>
+          <aside class="portal-sidebar">
+            <div class="card card--glass" id="portal-quick-guide"></div>
+            <div class="card card--glass" id="portal-tips"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="all-companies" class="section section--padded">
+        <header class="section__header">
+          <span class="section__eyebrow">Master Directory</span>
+          <h3>All companies from the Top 50 dataset</h3>
+          <p>
+            Filter by category, timeline, or location. Use the search to pinpoint opportunities
+            instantly.
+          </p>
+        </header>
+        <div class="filters" id="filters">
+          <div class="filters__search">
+            <label for="search" class="sr-only">Search companies</label>
+            <input id="search" type="search" placeholder="Search by company, category, or city" />
+          </div>
+          <div class="filters__row">
+            <div class="filters__chips" id="category-filters"></div>
+            <div class="filters__meta">
+              <span id="result-count" class="result-count"></span>
+              <button id="clear-filters" class="chip chip--clear" type="button">Clear</button>
+            </div>
+          </div>
+        </div>
+        <div class="directory" id="company-directory"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state__icon">🔍</div>
+          <h4>No matches yet</h4>
+          <p>Try removing a filter or searching with a different keyword.</p>
+        </div>
+      </section>
+      <section id="timeline" class="section section--dark">
+        <header class="section__header">
+          <span class="section__eyebrow">2026 Roadmap</span>
+          <h3>Internship timeline &amp; preparation playbook</h3>
+          <p>
+            Month-by-month hiring windows, action items, and preparation priorities from the 2026
+            internship calendar.
+          </p>
+        </header>
+        <div class="timeline__grid" id="timeline-grid"></div>
+        <div class="timeline__panels" id="timeline-panels"></div>
+      </section>
+    </main>
+
+      <footer class="footer">
+        <p>
+          Crafted for 2026 hiring season · Data sources: Top 50 Indian Companies for Internships 2026, Internship Application Timeline 2026
+        </p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
+

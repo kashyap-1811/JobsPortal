@@ -1,0 +1,1570 @@
+{
+  "metadata": {
+    "title": "Ahmedabad - Indian Startups & Companies Internship Data 2026",
+    "last_updated": "November 2025",
+    "focus": "Summer Internships, Full-time Internships, Tech Companies",
+    "location": "Ahmedabad, Gujarat, India",
+    "total_companies": 47,
+    "total_job_portals": 10
+  },
+  "statistics": {
+    "mnc_companies": 15,
+    "indian_startups": 25,
+    "government_psu": 3,
+    "gusec_incubated": 4,
+    "average_stipend_range": "₹5,000 - ₹40,000/month",
+    "typical_duration": "2-6 months",
+    "peak_application_period": "December - March",
+    "summer_internship_period": "May - July"
+  },
+  "tier_classification": {
+    "tier_1": {
+      "stipend_range": "₹25,000+",
+      "companies": [
+        "Infosys",
+        "IBM",
+        "Deloitte",
+        "EY",
+        "PWC",
+        "Paytm",
+        "PhonePe"
+      ]
+    },
+    "tier_2": {
+      "stipend_range": "₹15,000-25,000",
+      "companies": [
+        "TCS",
+        "Wipro",
+        "Cognizant",
+        "HCL",
+        "Tech Mahindra",
+        "Infibeam"
+      ]
+    },
+    "tier_3": {
+      "stipend_range": "₹10,000-15,000",
+      "companies": [
+        "Most startups and small companies"
+      ]
+    },
+    "training": {
+      "stipend_range": "₹3,000-8,000",
+      "companies": [
+        "GUSEC startups",
+        "Small training companies"
+      ]
+    }
+  },
+  "companies": [
+    {
+      "id": 1,
+      "name": "TCS (Tata Consultancy Services)",
+      "company_type": "IT Services & Consulting - MNC",
+      "category": "MNC",
+      "locations": [
+        "Multiple offices across Ahmedabad"
+      ],
+      "internship_programs": [
+        "Summer Internship",
+        "Industrial Training"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA students (2nd year onwards)",
+      "career_page": "https://www.tcs.com/careers",
+      "internship_portal": "https://ibegin.tcs.com",
+      "focus_areas": [
+        "Software Development",
+        "Testing",
+        "Cloud Computing",
+        "Data Analytics"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 2,
+      "name": "Infosys",
+      "company_type": "IT Services & Consulting - MNC",
+      "category": "MNC",
+      "locations": [
+        "Infosys Campus, Ahmedabad"
+      ],
+      "internship_programs": [
+        "InStep (Global Internship Program)"
+      ],
+      "duration": "8-24 weeks",
+      "stipend_range": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Pre-final & Final year students",
+      "career_page": "https://www.infosys.com/careers",
+      "internship_portal": "https://infosys.com/instep",
+      "focus_areas": [
+        "AI/ML",
+        "Blockchain",
+        "Cloud",
+        "Cybersecurity"
+      ],
+      "application_period": "October-December (for summer)"
+    },
+    {
+      "id": 3,
+      "name": "Wipro",
+      "company_type": "IT Services & Consulting - MNC",
+      "category": "MNC",
+      "locations": [
+        "Wipro Ahmedabad Development Center"
+      ],
+      "internship_programs": [
+        "Summer Internship Program"
+      ],
+      "duration": "2-3 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 30000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students (final 2 years)",
+      "career_page": "https://careers.wipro.com",
+      "additional_links": [
+        "https://careers.wipro.com/students-and-graduates"
+      ],
+      "focus_areas": [
+        "Software Engineering",
+        "Testing",
+        "Infrastructure"
+      ],
+      "application_period": "January-March"
+    },
+    {
+      "id": 4,
+      "name": "IBM India",
+      "company_type": "Technology & Consulting - MNC",
+      "category": "MNC",
+      "locations": [
+        "IBM Ahmedabad Office"
+      ],
+      "internship_programs": [
+        "Extreme Blue",
+        "Regular Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/M.Tech students",
+      "career_page": "https://www.ibm.com/in-en/employment",
+      "internship_portal": "https://www.ibm.com/employment/entrylevel",
+      "focus_areas": [
+        "Cloud Computing",
+        "AI",
+        "Data Science",
+        "Quantum Computing"
+      ],
+      "application_period": "Rolling applications"
+    },
+    {
+      "id": 5,
+      "name": "HCLTech",
+      "company_type": "IT Services & Engineering - MNC",
+      "category": "MNC",
+      "locations": [
+        "HCL Ahmedabad Campus"
+      ],
+      "internship_programs": [
+        "TechBee",
+        "Summer Internship"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 12000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering & MCA students",
+      "career_page": "https://www.hcltech.com/careers",
+      "additional_links": [
+        "https://www.hcltech.com/early-career-programs"
+      ],
+      "focus_areas": [
+        "Software Development",
+        "Digital Technologies"
+      ],
+      "application_period": "December-February"
+    },
+    {
+      "id": 6,
+      "name": "Cognizant",
+      "company_type": "IT Services & Digital Solutions - MNC",
+      "category": "MNC",
+      "locations": [
+        "Cognizant Ahmedabad Office"
+      ],
+      "internship_programs": [
+        "Summer Internship",
+        "GenC Elevate"
+      ],
+      "duration": "2-4 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 28000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Pre-final year & Final year",
+      "career_page": "https://careers.cognizant.com",
+      "additional_links": [
+        "https://careers.cognizant.com/in/en/students"
+      ],
+      "focus_areas": [
+        "Full Stack Development",
+        "Cloud",
+        "Analytics"
+      ],
+      "application_period": "November-January"
+    },
+    {
+      "id": 7,
+      "name": "L&T Infotech (LTIMindtree)",
+      "company_type": "IT Services & Solutions - MNC",
+      "category": "MNC",
+      "locations": [
+        "Ahmedabad Development Center"
+      ],
+      "internship_programs": [
+        "Summer Training Program"
+      ],
+      "duration": "2-3 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 30000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students (3rd & 4th year)",
+      "career_page": "https://www.ltimindtree.com/careers",
+      "additional_links": [
+        "https://www.ltimindtree.com/careers/campus-hiring"
+      ],
+      "focus_areas": [
+        "Digital Solutions",
+        "Cloud",
+        "Analytics"
+      ],
+      "application_period": "January-March"
+    },
+    {
+      "id": 8,
+      "name": "Tech Mahindra",
+      "company_type": "IT Services & Consulting - MNC",
+      "category": "MNC",
+      "locations": [
+        "Tech Mahindra Ahmedabad"
+      ],
+      "internship_programs": [
+        "Summer Internship Program"
+      ],
+      "duration": "2-3 months",
+      "stipend_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA students",
+      "career_page": "https://www.techmahindra.com/careers",
+      "additional_links": [
+        "https://www.techmahindra.com/en-in/careers/campus"
+      ],
+      "focus_areas": [
+        "5G",
+        "IoT",
+        "Cybersecurity",
+        "Cloud"
+      ],
+      "application_period": "December-February"
+    },
+    {
+      "id": 9,
+      "name": "Infibeam Avenues",
+      "company_type": "E-commerce & Fintech - Unicorn",
+      "category": "Unicorn",
+      "headquarters": "Ahmedabad, Gujarat",
+      "internship_programs": [
+        "Summer Internship",
+        "Product Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 35000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA (all years)",
+      "career_page": "https://www.infibeam.com/careers",
+      "additional_links": [
+        "https://careers.infibeam.com"
+      ],
+      "focus_areas": [
+        "E-commerce",
+        "Payment Gateway",
+        "Fintech"
+      ],
+      "application_period": "Year-round",
+      "note": "First Indian e-commerce company listed on stock exchange"
+    },
+    {
+      "id": 10,
+      "name": "OneHash (Sylvr)",
+      "company_type": "CRM SaaS Startup",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Product",
+        "Engineering",
+        "Marketing Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Students & Recent Graduates",
+      "career_page": "https://onehash.ai/careers",
+      "linkedin": "https://www.linkedin.com/company/onehash",
+      "focus_areas": [
+        "CRM Software",
+        "SaaS",
+        "Product Development"
+      ],
+      "tech_stack": [
+        "Python",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 11,
+      "name": "Innovify",
+      "company_type": "Product Development Startup",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Software Development",
+        "Design Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students (2nd year onwards)",
+      "career_page": "https://innovify.com/careers",
+      "additional_links": [
+        "https://wellfound.com/company/innovify"
+      ],
+      "focus_areas": [
+        "Mobile Apps",
+        "Web Development",
+        "Product Design"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 12,
+      "name": "Moon Technolabs",
+      "company_type": "Software Development Company",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Web Development",
+        "Mobile App Development"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "BCA/B.Tech/MCA students",
+      "career_page": "https://www.moontechnolabs.com/careers",
+      "additional_links": [
+        "https://www.moontechnolabs.com/job-openings"
+      ],
+      "focus_areas": [
+        "Laravel",
+        "React Native",
+        "Flutter",
+        "Python Django"
+      ],
+      "application_period": "Year-round",
+      "training": "Provides industrial training with certificates"
+    },
+    {
+      "id": 13,
+      "name": "Zealous Services",
+      "company_type": "IT Services & Solutions",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Software Development",
+        "Testing Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 18000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA students",
+      "career_page": "https://www.zealousys.com/careers",
+      "contact": "careers@zealousys.com",
+      "focus_areas": [
+        "Custom Software",
+        "Mobile Apps",
+        "Web Development"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 14,
+      "name": "NimbleChapps",
+      "company_type": "Mobile App Development Company",
+      "category": "Startup",
+      "headquarters": "Ahmedabad (Satellite area)",
+      "internship_programs": [
+        "Mobile Development",
+        "Web Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering & IT students",
+      "career_page": "https://www.nimblechapps.com/careers",
+      "focus_areas": [
+        "Flutter",
+        "React Native",
+        "iOS",
+        "Android"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 15,
+      "name": "Cmarix Technolabs",
+      "company_type": "Web & Mobile Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Full Stack Development",
+        "UI/UX Design"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "IT/Computer students",
+      "career_page": "https://www.cmarix.com/careers",
+      "focus_areas": [
+        "PHP",
+        "Laravel",
+        "React",
+        "Angular",
+        "Node.js"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 16,
+      "name": "Elsner Technologies",
+      "company_type": "E-commerce Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "E-commerce Development",
+        "CMS Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 18000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/BCA/MCA students",
+      "career_page": "https://www.elsner.com/careers",
+      "focus_areas": [
+        "Magento",
+        "Shopify",
+        "WooCommerce",
+        "WordPress"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 17,
+      "name": "TRooTech Business Solutions",
+      "company_type": "Custom Software Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "PHP",
+        "Python",
+        "AI/ML",
+        "Business Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students & Freshers",
+      "career_page": "https://trootech.com/careers",
+      "focus_areas": [
+        "PHP",
+        "Python",
+        "React",
+        "AI/ML",
+        "CRM Implementation"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 18,
+      "name": "Bacancy Technology",
+      "company_type": "IT Outsourcing & Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Web Development",
+        "Mobile Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "IT students (all years)",
+      "career_page": "https://www.bacancytechnology.com/careers",
+      "focus_areas": [
+        "Laravel",
+        "React",
+        "Angular",
+        "Flutter",
+        "React Native"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 19,
+      "name": "Inexture Solutions",
+      "company_type": "Custom Software Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Software Development Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/BCA/MCA students",
+      "career_page": "https://www.inexture.com/careers",
+      "focus_areas": [
+        ".NET",
+        "PHP",
+        "Mobile App Development"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 20,
+      "name": "Sparks To Ideas",
+      "company_type": "Web & Mobile App Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "15-day Summer Internship",
+        "3-6 month Internships"
+      ],
+      "duration": "15 days to 6 months",
+      "stipend_range": {
+        "min": 3000,
+        "max": 12000,
+        "currency": "INR",
+        "period": "month or project-based"
+      },
+      "eligibility": "BCA/B.Tech students",
+      "career_page": "https://sparkstoideas.com/career",
+      "additional_links": [
+        "https://sparkstoideas.com/training"
+      ],
+      "focus_areas": [
+        "PHP",
+        "Python",
+        "React",
+        "Mobile Development"
+      ],
+      "application_period": "Year-round",
+      "note": "Popular for summer training programs"
+    },
+    {
+      "id": 21,
+      "name": "Spectrics Solutions",
+      "company_type": "IT Training & Software Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Python",
+        "Java",
+        "Machine Learning",
+        "PHP Internships"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 3000,
+        "max": 10000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering & IT students",
+      "career_page": "https://spectricssolutions.com/internship",
+      "focus_areas": [
+        "Python",
+        "Java",
+        "ML",
+        "PHP Development"
+      ],
+      "application_period": "Year-round",
+      "note": "Offers free trial internship programs"
+    },
+    {
+      "id": 22,
+      "name": "Unada Labs",
+      "company_type": "Tech Startup",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Full Stack Development Internship"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students",
+      "linkedin": "https://www.linkedin.com/company/unada-labs",
+      "focus_areas": [
+        "MERN Stack",
+        "Full Stack Development"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 23,
+      "name": "Torus IT Solutions",
+      "company_type": "IT Services",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Trainee Developer Program (2-year bond)"
+      ],
+      "duration": "6 months training + 18 months work",
+      "stipend_range": {
+        "min": 0,
+        "max": 0,
+        "currency": "INR",
+        "period": "Training stipend + job offer"
+      },
+      "eligibility": "Final year students",
+      "focus_areas": [
+        ".NET",
+        "JavaScript",
+        "SharePoint",
+        "Power BI",
+        "React"
+      ],
+      "application_period": "Rolling",
+      "note": "Includes 6-month training with bond agreement"
+    },
+    {
+      "id": 24,
+      "name": "Say2 Technologies",
+      "company_type": "Software Development",
+      "category": "Startup",
+      "headquarters": "Thaltej, Ahmedabad",
+      "internship_programs": [
+        "Technical Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 10000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA students",
+      "linkedin": "https://www.linkedin.com/company/say2technologies",
+      "focus_areas": [
+        "Web Development",
+        "Software Engineering"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 25,
+      "name": "BM Coder",
+      "company_type": "Web & Software Development",
+      "category": "Startup",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "UI/UX Design",
+        "Frontend Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Design & Engineering students",
+      "focus_areas": [
+        "UI/UX Design",
+        "Frontend Development"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 26,
+      "name": "Effe Studios (GUSEC Incubated)",
+      "company_type": "Creative & Tech Startup",
+      "category": "GUSEC Startup",
+      "location": "South Bopal, Ahmedabad",
+      "internship_programs": [
+        "2D Graphic Design Intern",
+        "Social Media Marketing Intern",
+        "Front-end Development Intern",
+        "Backend Development Intern"
+      ],
+      "duration": "2-4 months",
+      "stipend_range": {
+        "min": 3000,
+        "max": 8000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Students & Recent Graduates",
+      "career_page": "https://gusec.edu.in/work-with-startups",
+      "application_period": "Check GUSEC portal regularly"
+    },
+    {
+      "id": 27,
+      "name": "GUSEC Incubated Startups",
+      "company_type": "Multiple Startups",
+      "category": "GUSEC Startup",
+      "location": "Ahmedabad, Gujarat",
+      "internship_programs": [
+        "Summer Intern - Growth",
+        "Summer Intern - Tech"
+      ],
+      "duration": "2-3 months (summer)",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month + incentives"
+      },
+      "eligibility": "All year students",
+      "career_page": "https://gusec.edu.in/work-with-startups",
+      "focus_areas": [
+        "Growth Marketing",
+        "Software Development"
+      ],
+      "application_period": "April-May for summer internships"
+    },
+    {
+      "id": 28,
+      "name": "ICT Expert (GUSEC)",
+      "company_type": "Technology Services",
+      "category": "GUSEC Startup",
+      "location": "SG Highway, Ahmedabad",
+      "internship_programs": [
+        "ICT Internship"
+      ],
+      "duration": "2-3 months",
+      "stipend_range": {
+        "min": 2500,
+        "max": 2500,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "IT/Computer students",
+      "career_page": "https://gusec.edu.in",
+      "focus_areas": [
+        "IT Support",
+        "Networking"
+      ],
+      "application_period": "Through GUSEC portal"
+    },
+    {
+      "id": 29,
+      "name": "Paytm (Ahmedabad Office)",
+      "company_type": "Fintech - Unicorn",
+      "category": "Fintech",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Product",
+        "Engineering",
+        "Business Internships"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 25000,
+        "max": 50000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Pre-final & Final year students",
+      "career_page": "https://paytm.com/careers",
+      "additional_links": [
+        "https://paytm.com/careers/campus"
+      ],
+      "focus_areas": [
+        "Fintech",
+        "Mobile Apps",
+        "Backend Systems"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 30,
+      "name": "PhonePe (Operations in Ahmedabad)",
+      "company_type": "Fintech & Digital Payments",
+      "category": "Fintech",
+      "location": "Remote + Ahmedabad operations",
+      "internship_programs": [
+        "Engineering",
+        "Product",
+        "Analytics"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 30000,
+        "max": 60000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Top tier college students",
+      "career_page": "https://www.phonepe.com/careers",
+      "focus_areas": [
+        "Payment Systems",
+        "Backend Engineering"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 31,
+      "name": "TYB Eduzone",
+      "company_type": "Education Technology",
+      "category": "EdTech",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Personal Tutor",
+        "Content Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Graduates & Postgraduates",
+      "focus_areas": [
+        "Online Tutoring",
+        "Content Creation"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 32,
+      "name": "LakeBrains LLP",
+      "company_type": "EdTech & Software Solutions",
+      "category": "EdTech",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Sales & Marketing Intern"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month + incentives"
+      },
+      "eligibility": "Any graduate",
+      "linkedin": "https://www.linkedin.com/company/lakebrains",
+      "focus_areas": [
+        "Educational Software",
+        "Marketing"
+      ],
+      "application_period": "Rolling"
+    },
+    {
+      "id": 33,
+      "name": "Zealmax Ortho",
+      "company_type": "E-commerce & Healthcare Products",
+      "category": "E-commerce",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Marketing Intern (Social Media & E-commerce)"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 8000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Marketing/Business students",
+      "focus_areas": [
+        "E-commerce Marketing",
+        "Social Media"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 34,
+      "name": "TTEC (TeleTech)",
+      "company_type": "Customer Experience Technology - MNC",
+      "category": "MNC",
+      "location": "TTEC Ahmedabad Center",
+      "internship_programs": [
+        "Customer Support",
+        "Technology Internships"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 12000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Any graduate",
+      "career_page": "https://ttecjobs.com",
+      "additional_links": [
+        "https://ttecjobs.com/ahmedabad"
+      ],
+      "focus_areas": [
+        "Customer Experience",
+        "BPO",
+        "Technology"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 35,
+      "name": "Cimpress (VistaPrint)",
+      "company_type": "Mass Customization & E-commerce - MNC",
+      "category": "MNC",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Technology Trainee Program"
+      ],
+      "duration": "6-12 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 30000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering graduates",
+      "career_page": "https://cimpress.com/careers",
+      "focus_areas": [
+        "E-commerce",
+        "Manufacturing Technology"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 36,
+      "name": "Deloitte USI (Ahmedabad)",
+      "company_type": "Consulting & Professional Services - MNC",
+      "category": "Consulting - Big 4",
+      "location": "Ahmedabad Office",
+      "internship_programs": [
+        "Summer Internship",
+        "Consulting Projects"
+      ],
+      "duration": "2-3 months (summer)",
+      "stipend_range": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Top tier college students (pre-final/final year)",
+      "career_page": "https://www2.deloitte.com/in/en/careers.html",
+      "additional_links": [
+        "https://www2.deloitte.com/in/en/pages/careers/articles/students.html"
+      ],
+      "focus_areas": [
+        "Consulting",
+        "Technology",
+        "Analytics"
+      ],
+      "application_period": "December-February (for summer)"
+    },
+    {
+      "id": 37,
+      "name": "EY (Ernst & Young)",
+      "company_type": "Professional Services - Big 4",
+      "category": "Consulting - Big 4",
+      "location": "Ahmedabad Office",
+      "internship_programs": [
+        "Summer Internship Program"
+      ],
+      "duration": "6-8 weeks",
+      "stipend_range": {
+        "min": 25000,
+        "max": 45000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "CA, MBA, Engineering students",
+      "career_page": "https://www.ey.com/en_in/careers",
+      "additional_links": [
+        "https://www.ey.com/en_in/careers/students"
+      ],
+      "focus_areas": [
+        "Audit",
+        "Consulting",
+        "Tax",
+        "Technology"
+      ],
+      "application_period": "November-January"
+    },
+    {
+      "id": 38,
+      "name": "PWC (PricewaterhouseCoopers)",
+      "company_type": "Professional Services - Big 4",
+      "category": "Consulting - Big 4",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Vacation Internship"
+      ],
+      "duration": "4-8 weeks",
+      "stipend_range": {
+        "min": 20000,
+        "max": 40000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "CA, MBA, B.Tech students",
+      "career_page": "https://www.pwc.in/careers.html",
+      "additional_links": [
+        "https://www.pwc.in/careers/student-and-entry-level.html"
+      ],
+      "focus_areas": [
+        "Assurance",
+        "Consulting",
+        "Tax"
+      ],
+      "application_period": "December-February"
+    },
+    {
+      "id": 39,
+      "name": "Adani Group (IT Division)",
+      "company_type": "Conglomerate with IT Operations",
+      "category": "Conglomerate",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Technology & Engineering Internships"
+      ],
+      "duration": "2-6 months",
+      "stipend_range": {
+        "min": 15000,
+        "max": 35000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students (pre-final/final year)",
+      "career_page": "https://www.adani.com/careers",
+      "focus_areas": [
+        "IT Infrastructure",
+        "Digital Transformation"
+      ],
+      "application_period": "Campus hiring + direct applications"
+    },
+    {
+      "id": 40,
+      "name": "Torrent Power (IT Division)",
+      "company_type": "Power & Energy with IT Operations",
+      "category": "Energy",
+      "headquarters": "Ahmedabad",
+      "internship_programs": [
+        "Summer Training",
+        "IT Internships"
+      ],
+      "duration": "6-8 weeks",
+      "stipend_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students",
+      "career_page": "https://www.torrentpower.com/careers",
+      "focus_areas": [
+        "Power Systems",
+        "IT Infrastructure"
+      ],
+      "application_period": "March-May"
+    },
+    {
+      "id": 41,
+      "name": "HDFC Bank (Ahmedabad Branches)",
+      "company_type": "Banking & Financial Services",
+      "category": "Banking",
+      "location": "Multiple branches in Ahmedabad",
+      "internship_programs": [
+        "Summer Internship",
+        "Management Trainee"
+      ],
+      "duration": "6-8 weeks",
+      "stipend_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "MBA, B.Tech (CS/IT) students",
+      "career_page": "https://www.hdfcbank.com/personal/about-us/careers",
+      "focus_areas": [
+        "Banking Operations",
+        "IT Systems"
+      ],
+      "application_period": "March-May"
+    },
+    {
+      "id": 42,
+      "name": "ICICI Bank (Ahmedabad)",
+      "company_type": "Banking & Financial Services",
+      "category": "Banking",
+      "location": "Ahmedabad branches & back office",
+      "internship_programs": [
+        "Summer Internship Program"
+      ],
+      "duration": "6-10 weeks",
+      "stipend_range": {
+        "min": 12000,
+        "max": 30000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "MBA, Engineering students",
+      "career_page": "https://www.icicibank.com/career",
+      "focus_areas": [
+        "Retail Banking",
+        "Technology"
+      ],
+      "application_period": "February-April"
+    },
+    {
+      "id": 43,
+      "name": "ISRO Ahmedabad (Space Applications Centre)",
+      "company_type": "Government - Space Research",
+      "category": "Government",
+      "location": "SAC, Ahmedabad",
+      "internship_programs": [
+        "Summer Internship",
+        "Project Trainee"
+      ],
+      "duration": "6-12 weeks",
+      "stipend_range": {
+        "min": 10000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Engineering students (3rd/4th year)",
+      "career_page": "https://www.isro.gov.in/Careers.html",
+      "additional_links": [
+        "https://www.sac.gov.in"
+      ],
+      "focus_areas": [
+        "Satellite Technology",
+        "Remote Sensing"
+      ],
+      "application_period": "January-March (for summer)",
+      "note": "Highly competitive, requires good academic record"
+    },
+    {
+      "id": 44,
+      "name": "Physical Research Laboratory (PRL)",
+      "company_type": "Government Research Lab",
+      "category": "Government",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Summer Research Program"
+      ],
+      "duration": "8-10 weeks",
+      "stipend_range": {
+        "min": 8000,
+        "max": 12000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "MSc, B.Tech students",
+      "career_page": "https://www.prl.res.in",
+      "focus_areas": [
+        "Space & Atmospheric Sciences",
+        "Astronomy"
+      ],
+      "application_period": "February-March"
+    },
+    {
+      "id": 45,
+      "name": "GSFC (Gujarat State Fertilizers & Chemicals)",
+      "company_type": "Government PSU",
+      "category": "Government",
+      "location": "Vadodara (near Ahmedabad)",
+      "internship_programs": [
+        "Summer Training",
+        "Industrial Training"
+      ],
+      "duration": "4-6 weeks",
+      "stipend_range": {
+        "min": 5000,
+        "max": 10000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "Chemical/Mechanical/IT Engineering students",
+      "career_page": "https://www.gsfclimited.com/careers",
+      "application_period": "March-April"
+    },
+    {
+      "id": 46,
+      "name": "Electrocom Software",
+      "company_type": "Software Development",
+      "category": "Startup",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "AI/ML Internship",
+        "Software Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 15000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "B.Tech/MCA students",
+      "focus_areas": [
+        "Artificial Intelligence",
+        "Machine Learning"
+      ],
+      "application_period": "Year-round"
+    },
+    {
+      "id": 47,
+      "name": "Adopt Net Tech",
+      "company_type": "Web Development",
+      "category": "Startup",
+      "location": "Ahmedabad",
+      "internship_programs": [
+        "Angular Intern",
+        "Frontend Development"
+      ],
+      "duration": "3-6 months",
+      "stipend_range": {
+        "min": 5000,
+        "max": 12000,
+        "currency": "INR",
+        "period": "month"
+      },
+      "eligibility": "IT/CS students",
+      "focus_areas": [
+        "Angular",
+        "React",
+        "Frontend Technologies"
+      ],
+      "application_period": "Rolling"
+    }
+  ],
+  "job_portals": [
+    {
+      "id": 1,
+      "name": "Internshala",
+      "website": "https://internshala.com",
+      "ahmedabad_link": "https://internshala.com/internships/internship-in-ahmedabad",
+      "total_listings": "2862+ paid internships in Ahmedabad",
+      "best_for": "Verified internships, work-from-home options",
+      "special_features": [
+        "Resume builder",
+        "Free training courses"
+      ],
+      "application_type": "Direct application through portal"
+    },
+    {
+      "id": 2,
+      "name": "LinkedIn",
+      "website": "https://www.linkedin.com/jobs",
+      "search_filter": "Internship + Ahmedabad filters",
+      "total_listings": "1000+ IT jobs, 166+ internship positions",
+      "best_for": "Professional networking, company research",
+      "special_features": [
+        "Direct recruiter contact",
+        "Alumni connections"
+      ],
+      "application_type": "Easy apply feature, direct applications"
+    },
+    {
+      "id": 3,
+      "name": "Indeed India",
+      "website": "https://www.indeed.co.in",
+      "search_filter": "Search internship + Ahmedabad",
+      "total_listings": "200+ IT internships, 400+ IT jobs",
+      "best_for": "Salary information, company reviews",
+      "special_features": [
+        "Resume upload",
+        "Job alerts"
+      ],
+      "application_type": "Direct & Indeed apply options"
+    },
+    {
+      "id": 4,
+      "name": "Unstop (Dare2Compete)",
+      "website": "https://unstop.com",
+      "ahmedabad_filter": "Available in location filters",
+      "total_listings": "27,000+ internships across India",
+      "best_for": "Hackathons, competitions, challenges",
+      "special_features": [
+        "Skill-based shortlisting",
+        "Certificates"
+      ],
+      "application_type": "Competition + internship bundled opportunities"
+    },
+    {
+      "id": 5,
+      "name": "Wellfound (AngelList)",
+      "website": "https://wellfound.com",
+      "ahmedabad_link": "https://wellfound.com/location/ahmedabad",
+      "best_for": "Startup internships, equity opportunities",
+      "special_features": [
+        "Direct founder contact",
+        "Startup culture",
+        "View company tech stack"
+      ],
+      "application_type": "Direct applications to startups"
+    },
+    {
+      "id": 6,
+      "name": "CutShort",
+      "website": "https://cutshort.io",
+      "ahmedabad_link": "https://cutshort.io/jobs/ahmedabad",
+      "total_listings": "50+ startup jobs in Ahmedabad",
+      "best_for": "Tech startups, video profiles",
+      "special_features": [
+        "No middlemen",
+        "Direct hiring"
+      ],
+      "application_type": "Video introduction + direct contact"
+    },
+    {
+      "id": 7,
+      "name": "Naukri Campus",
+      "website": "https://www.naukri.com/campus-recruitment",
+      "best_for": "Campus placements, fresher jobs",
+      "special_features": [
+        "Campus hiring drives",
+        "Company visits"
+      ],
+      "focus": "Mass recruitment drives",
+      "application_type": "Create campus profile"
+    },
+    {
+      "id": 8,
+      "name": "GitHub Jobs",
+      "website": "https://jobs.github.com",
+      "location_filter": "Remote + Ahmedabad",
+      "best_for": "Developer jobs, tech internships",
+      "special_features": [
+        "Open source contributions visible"
+      ],
+      "focus": "Pure tech roles",
+      "application_type": "Direct company applications"
+    },
+    {
+      "id": 9,
+      "name": "Hirect",
+      "website": "https://hirect.in",
+      "location_filter": "Ahmedabad filter available",
+      "best_for": "Direct chat with hiring managers",
+      "special_features": [
+        "No middlemen",
+        "Fast process"
+      ],
+      "focus": "Startup + product companies",
+      "application_type": "Chat-based applications"
+    },
+    {
+      "id": 10,
+      "name": "Foundit (Monster India)",
+      "website": "https://www.foundit.in",
+      "location_filter": "Ahmedabad internships",
+      "best_for": "Traditional companies, MNCs",
+      "special_features": [
+        "Career advice",
+        "Resume services"
+      ],
+      "application_type": "Profile-based matching"
+    }
+  ],
+  "summer_internship_top_picks": [
+    {
+      "rank": 1,
+      "company": "Infosys InStep",
+      "duration": "8-10 weeks (May-July)",
+      "stipend": "₹20,000 - ₹40,000/month",
+      "application_period": "October-December",
+      "best_for": "Pre-final year students"
+    },
+    {
+      "rank": 2,
+      "company": "TCS Summer Internship",
+      "duration": "8 weeks (June-July)",
+      "stipend": "₹15,000 - ₹25,000/month",
+      "application_period": "December-February",
+      "best_for": "All year students"
+    },
+    {
+      "rank": 3,
+      "company": "Wipro Summer Internship",
+      "duration": "8-10 weeks",
+      "stipend": "₹15,000 - ₹30,000/month",
+      "application_period": "January-March",
+      "best_for": "Final 2 years"
+    },
+    {
+      "rank": 4,
+      "company": "IBM Summer Internship",
+      "duration": "10-12 weeks",
+      "stipend": "₹20,000 - ₹40,000/month",
+      "application_period": "Rolling (apply by March)",
+      "best_for": "Technical students"
+    },
+    {
+      "rank": 5,
+      "company": "GUSEC Incubated Startups",
+      "duration": "8-10 weeks",
+      "stipend": "₹5,000 - ₹15,000/month",
+      "application_period": "April-May",
+      "best_for": "All students, easier to get"
+    }
+  ],
+  "application_tips": {
+    "best_application_time": {
+      "mnc_companies": "December to February (TCS, Infosys, Wipro)",
+      "startups": "March to April (Startups and small companies)",
+      "tech_startups": "Year-round (apply anytime)"
+    },
+    "average_stipend_by_category": {
+      "mnc_companies": "₹15,000 - ₹40,000/month",
+      "product_startups": "₹10,000 - ₹25,000/month",
+      "service_startups": "₹5,000 - ₹15,000/month",
+      "training_based": "₹3,000 - ₹8,000/month"
+    },
+    "document_checklist": [
+      "Updated Resume (1-page, ATS-friendly)",
+      "College ID Card",
+      "No Objection Certificate (NOC) from college",
+      "Marksheets (if required)",
+      "Portfolio/GitHub (for tech roles)"
+    ],
+    "top_skills_in_demand": [
+      "Full Stack Development (MERN, MEAN)",
+      "Mobile Development (Flutter, React Native)",
+      "PHP/Laravel Development",
+      "Python/Django Development",
+      "UI/UX Design",
+      "Digital Marketing",
+      "Data Analytics",
+      "AI/ML (emerging)"
+    ],
+    "networking_tips": [
+      "Join local tech meetups in Ahmedabad",
+      "Connect with alumni from your college working in Ahmedabad",
+      "Attend GUSEC events and startup meetups",
+      "Use LinkedIn to connect with HR managers",
+      "Visit company career pages directly"
+    ]
+  },
+  "colleges_with_placement_cells": [
+    {
+      "name": "NIRMA UNIVERSITY",
+      "website": "https://www.nirmauni.ac.in"
+    },
+    {
+      "name": "DA-IICT",
+      "website": "https://www.daiict.ac.in"
+    },
+    {
+      "name": "LDCE (L.D. College of Engineering)",
+      "website": "https://www.ldce.ac.in"
+    },
+    {
+      "name": "Gujarat University",
+      "website": "https://www.gujaratuniversity.ac.in"
+    },
+    {
+      "name": "PDPU",
+      "website": "https://www.pdpu.ac.in"
+    },
+    {
+      "name": "Silver Oak University",
+      "website": "https://silveroakuni.ac.in"
+    }
+  ]
+}

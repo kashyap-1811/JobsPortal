@@ -1,0 +1,491 @@
+{
+  "metadata": {
+    "title": "Top Validated Job Portals in India 2026",
+    "description": "Comprehensive list of verified and trusted job portals for internships, fresher jobs, and experienced hiring in India",
+    "last_updated": "November 2025",
+    "total_portals": 20,
+    "categories": [
+      "General Job Portals",
+      "Internship-Specific",
+      "Tech-Focused",
+      "Startup Jobs",
+      "Fresher Jobs",
+      "Professional Networking"
+    ]
+  },
+  "portals": [
+    {
+      "id": 1,
+      "name": "Internshala",
+      "url": "https://internshala.com",
+      "category": "Internship-Specific",
+      "description": "India's #1 internship and training platform with 120,000+ paid internships",
+      "monthly_users": "21+ million",
+      "total_listings": "120,000+",
+      "verified": true,
+      "rating": 4.5,
+      "best_for": "Students, Freshers, Entry-level jobs",
+      "key_features": [
+        "AI resume builder",
+        "Training courses",
+        "Certificates",
+        "WFH internships",
+        "Mobile app"
+      ],
+      "pricing": "Free for students",
+      "specialization": "Internships and entry-level positions",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 2,
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs",
+      "category": "Professional Networking",
+      "description": "World's largest professional network with extensive job listings",
+      "monthly_users": "100+ million in India",
+      "total_listings": "Millions",
+      "verified": true,
+      "rating": 4.7,
+      "best_for": "Professionals, Networking, Senior roles",
+      "key_features": [
+        "Professional networking",
+        "Easy Apply",
+        "Salary insights",
+        "Company reviews",
+        "Skill assessments"
+      ],
+      "pricing": "Free (Premium available)",
+      "specialization": "Professional networking and mid-to-senior positions",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 3,
+      "name": "Unstop",
+      "url": "https://unstop.com",
+      "category": "Competition Platform",
+      "description": "Hackathons and hiring challenges with 27,000+ opportunities",
+      "monthly_users": "6+ million students",
+      "total_listings": "27,088+",
+      "verified": true,
+      "rating": 4.6,
+      "best_for": "Students, Competition enthusiasts, Campus hiring",
+      "key_features": [
+        "Company hackathons",
+        "Coding competitions",
+        "Hiring challenges",
+        "Direct recruitment"
+      ],
+      "pricing": "Free for students",
+      "specialization": "Company challenges (Flipkart Grid, Code for Good, HackTag)",
+      "trust_score": "High"
+    },
+    {
+      "id": 4,
+      "name": "Naukri.com",
+      "url": "https://www.naukri.com",
+      "category": "General Job Portal",
+      "description": "India's largest and oldest job portal with 50+ million users",
+      "monthly_users": "50+ million",
+      "total_listings": "Lakhs of jobs",
+      "verified": true,
+      "rating": 4.3,
+      "best_for": "All job seekers, Experienced professionals",
+      "key_features": [
+        "Advanced filters",
+        "Resume services",
+        "Job alerts",
+        "Salary estimates",
+        "Company reviews"
+      ],
+      "pricing": "Free for jobseekers",
+      "specialization": "General job search across all sectors",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 5,
+      "name": "Indeed India",
+      "url": "https://www.indeed.co.in",
+      "category": "Global Job Search",
+      "description": "World's #1 job site with comprehensive listings",
+      "monthly_users": "Millions",
+      "total_listings": "Extensive",
+      "verified": true,
+      "rating": 4.4,
+      "best_for": "Freshers, Entry-level, All industries",
+      "key_features": [
+        "Easy interface",
+        "Resume upload",
+        "Salary estimates",
+        "Company reviews",
+        "Job alerts"
+      ],
+      "pricing": "Free",
+      "specialization": "Job aggregation from multiple sources",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 6,
+      "name": "Wellfound (AngelList)",
+      "url": "https://wellfound.com",
+      "category": "Startup Jobs",
+      "description": "Premier platform for startup jobs with equity options",
+      "monthly_users": "Significant",
+      "total_listings": "Thousands",
+      "verified": true,
+      "rating": 4.5,
+      "best_for": "Startup enthusiasts, Tech roles, Equity seekers",
+      "key_features": [
+        "Direct founder contact",
+        "Equity options",
+        "Startup culture insights",
+        "Remote work"
+      ],
+      "pricing": "Free",
+      "specialization": "Startup ecosystem jobs",
+      "trust_score": "High"
+    },
+    {
+      "id": 7,
+      "name": "LetsIntern",
+      "url": "https://www.letsintern.com",
+      "category": "Internship-Specific",
+      "description": "Verified internships with certificate programs",
+      "monthly_users": "Growing",
+      "total_listings": "Thousands",
+      "verified": true,
+      "rating": 4.3,
+      "best_for": "Students, WFH internships, Certificates",
+      "key_features": [
+        "Verified internships",
+        "WFH options",
+        "Certificates",
+        "Skill matching"
+      ],
+      "pricing": "Free",
+      "specialization": "Virtual and remote internships",
+      "trust_score": "Medium-High"
+    },
+    {
+      "id": 8,
+      "name": "HackerRank Jobs",
+      "url": "https://www.hackerrank.com/jobs",
+      "category": "Tech-Focused",
+      "description": "Coding skill-based job matching for developers",
+      "monthly_users": "Millions of developers",
+      "total_listings": "Tech roles",
+      "verified": true,
+      "rating": 4.5,
+      "best_for": "Developers, Competitive programmers",
+      "key_features": [
+        "Skill-based matching",
+        "Coding assessments",
+        "Company challenges",
+        "Direct recruitment"
+      ],
+      "pricing": "Free",
+      "specialization": "Developer jobs with coding assessments",
+      "trust_score": "High"
+    },
+    {
+      "id": 9,
+      "name": "HackerEarth",
+      "url": "https://www.hackerearth.com",
+      "category": "Tech-Focused",
+      "description": "Hiring challenges and hackathons for tech roles",
+      "monthly_users": "7+ million developers",
+      "total_listings": "Tech challenges",
+      "verified": true,
+      "rating": 4.4,
+      "best_for": "Developers, Hackathon participants",
+      "key_features": [
+        "Company hackathons",
+        "Coding challenges",
+        "Skill assessments",
+        "Direct hiring"
+      ],
+      "pricing": "Free",
+      "specialization": "Tech hiring through challenges",
+      "trust_score": "High"
+    },
+    {
+      "id": 10,
+      "name": "Glassdoor India",
+      "url": "https://www.glassdoor.co.in",
+      "category": "Company Reviews & Jobs",
+      "description": "Job search with company reviews and salary insights",
+      "monthly_users": "Millions",
+      "total_listings": "Extensive",
+      "verified": true,
+      "rating": 4.4,
+      "best_for": "Company research, Culture insights",
+      "key_features": [
+        "Company reviews",
+        "Salary transparency",
+        "Interview experiences",
+        "CEO ratings"
+      ],
+      "pricing": "Free",
+      "specialization": "Company insights and transparent job search",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 11,
+      "name": "Instahyre",
+      "url": "https://www.instahyre.com",
+      "category": "Tech-Focused",
+      "description": "Curated tech opportunities with high response rates",
+      "monthly_users": "Tech professionals",
+      "total_listings": "Curated",
+      "verified": true,
+      "rating": 4.3,
+      "best_for": "Experienced tech professionals",
+      "key_features": [
+        "Curated opportunities",
+        "5X higher response",
+        "Direct connect",
+        "Privacy protection"
+      ],
+      "pricing": "Free",
+      "specialization": "Curated tech hiring",
+      "trust_score": "High"
+    },
+    {
+      "id": 12,
+      "name": "Apna.co",
+      "url": "https://apna.co",
+      "category": "AI-Driven Platform",
+      "description": "AI-driven job platform for all job categories",
+      "monthly_users": "50+ million",
+      "total_listings": "Lakhs",
+      "verified": true,
+      "rating": 4.3,
+      "best_for": "Freshers, Local city jobs",
+      "key_features": [
+        "AI matching",
+        "Verified talent",
+        "Video profiles",
+        "Regional languages",
+        "70+ cities"
+      ],
+      "pricing": "Free",
+      "specialization": "Mass hiring with AI precision",
+      "trust_score": "High"
+    },
+    {
+      "id": 13,
+      "name": "Foundit (Monster India)",
+      "url": "https://www.foundit.in",
+      "category": "General Job Portal",
+      "description": "8+ lakh job vacancies with resume services",
+      "monthly_users": "Millions",
+      "total_listings": "8+ lakh",
+      "verified": true,
+      "rating": 4.2,
+      "best_for": "IT professionals, Recent graduates",
+      "key_features": [
+        "Skill recommendations",
+        "Resume scoring",
+        "Career tips",
+        "Real-time tracking"
+      ],
+      "pricing": "Free",
+      "specialization": "Engineering and IT sector",
+      "trust_score": "High"
+    },
+    {
+      "id": 14,
+      "name": "Shine.com",
+      "url": "https://www.shine.com",
+      "category": "General Job Portal",
+      "description": "Job portal with skill tests and resume services",
+      "monthly_users": "Millions",
+      "total_listings": "Extensive",
+      "verified": true,
+      "rating": 4.1,
+      "best_for": "All job seekers, Skill testing",
+      "key_features": [
+        "Skill tests",
+        "Resume services",
+        "Job alerts",
+        "Career advice",
+        "Salary info"
+      ],
+      "pricing": "Free",
+      "specialization": "General job search with assessments",
+      "trust_score": "High"
+    },
+    {
+      "id": 15,
+      "name": "TimesJobs",
+      "url": "https://www.timesjobs.com",
+      "category": "General Job Portal",
+      "description": "Job portal powered by Times Group",
+      "monthly_users": "Millions",
+      "total_listings": "Extensive",
+      "verified": true,
+      "rating": 4.0,
+      "best_for": "All sectors, All experience levels",
+      "key_features": [
+        "Times Group backing",
+        "Job alerts",
+        "Recruiter connection",
+        "Career resources"
+      ],
+      "pricing": "Free",
+      "specialization": "General job search",
+      "trust_score": "High"
+    },
+    {
+      "id": 16,
+      "name": "Freshersworld",
+      "url": "https://www.freshersworld.com",
+      "category": "Fresher Jobs",
+      "description": "Dedicated platform for campus placements and fresher jobs",
+      "monthly_users": "College students",
+      "total_listings": "Fresher-focused",
+      "verified": true,
+      "rating": 4.0,
+      "best_for": "Campus placements, Entry-level",
+      "key_features": [
+        "Campus updates",
+        "Government jobs",
+        "Mock tests",
+        "Interview prep",
+        "Resume builder"
+      ],
+      "pricing": "Free",
+      "specialization": "Fresher and campus hiring",
+      "trust_score": "Medium-High"
+    },
+    {
+      "id": 17,
+      "name": "GetWork",
+      "url": "https://getwork.org",
+      "category": "Fresher Jobs",
+      "description": "Leading fresher hiring platform",
+      "monthly_users": "Freshers",
+      "total_listings": "Thousands",
+      "verified": true,
+      "rating": 4.1,
+      "best_for": "Freshers, First job seekers",
+      "key_features": [
+        "Personalized recommendations",
+        "Resume tools",
+        "Career guidance",
+        "Skill assessments"
+      ],
+      "pricing": "Free",
+      "specialization": "Fresher jobs",
+      "trust_score": "Medium"
+    },
+    {
+      "id": 18,
+      "name": "Hirect",
+      "url": "https://hirect.in",
+      "category": "Direct Hiring",
+      "description": "Direct chat with hiring managers",
+      "monthly_users": "Growing",
+      "total_listings": "Startup-focused",
+      "verified": true,
+      "rating": 4.2,
+      "best_for": "Direct HR communication, Startups",
+      "key_features": [
+        "Direct chat",
+        "No middlemen",
+        "Fast hiring",
+        "Mobile-first"
+      ],
+      "pricing": "Free",
+      "specialization": "Direct employer connection",
+      "trust_score": "Medium-High"
+    },
+    {
+      "id": 19,
+      "name": "AICTE Internship Portal",
+      "url": "https://internship.aicte-india.org",
+      "category": "Government Portal",
+      "description": "Official AICTE portal for engineering students",
+      "monthly_users": "Engineering students",
+      "total_listings": "Government & private",
+      "verified": true,
+      "rating": 3.8,
+      "best_for": "Engineering students, Verified opportunities",
+      "key_features": [
+        "Government backing",
+        "Verified internships",
+        "Certificates",
+        "Free access"
+      ],
+      "pricing": "Free",
+      "specialization": "Engineering internships",
+      "trust_score": "Very High"
+    },
+    {
+      "id": 20,
+      "name": "JobHai",
+      "url": "https://jobhai.com",
+      "category": "Local Jobs",
+      "description": "Local job search with 16+ lakh jobs",
+      "monthly_users": "Blue & white collar",
+      "total_listings": "16+ lakh",
+      "verified": true,
+      "rating": 4.0,
+      "best_for": "Local jobs, Direct HR contact",
+      "key_features": [
+        "Local focus",
+        "Call HR directly",
+        "Salary insights",
+        "Regional languages"
+      ],
+      "pricing": "Free",
+      "specialization": "Local and blue-collar jobs",
+      "trust_score": "Medium-High"
+    }
+  ],
+  "quick_guide": {
+    "best_for_internships": [
+      "Internshala",
+      "Unstop",
+      "LetsIntern"
+    ],
+    "best_for_tech_jobs": [
+      "HackerRank",
+      "HackerEarth",
+      "Instahyre"
+    ],
+    "best_for_freshers": [
+      "Freshersworld",
+      "GetWork",
+      "Apna.co",
+      "Internshala"
+    ],
+    "best_for_startups": [
+      "Wellfound",
+      "Hirect"
+    ],
+    "best_for_experienced": [
+      "LinkedIn",
+      "Naukri",
+      "Instahyre"
+    ],
+    "highest_trust_score": [
+      "LinkedIn",
+      "Naukri",
+      "Indeed",
+      "Internshala",
+      "AICTE Portal"
+    ]
+  },
+  "tips": [
+    "Register on at least 3-5 platforms",
+    "Complete your profile 100%",
+    "Set up job alerts with filters",
+    "Apply within first 48 hours",
+    "Use LinkedIn for networking",
+    "For tech: maintain HackerRank/HackerEarth profiles",
+    "Participate in Unstop competitions",
+    "Check Internshala daily",
+    "Research companies on Glassdoor",
+    "For startups: use Wellfound"
+  ]
+}

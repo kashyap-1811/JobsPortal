@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "title": "India Tech Companies & Internships 2026 - City-wise Guide",
+    "last_updated": "November 2025",
+    "cities_covered": [
+      "Bangalore",
+      "Mumbai",
+      "Pune",
+      "Delhi/NCR",
+      "Hyderabad",
+      "Chennai"
+    ],
+    "total_companies": 70,
+    "focus": "Off-Campus Internships, Summer Internships, Full-time Opportunities"
+  },
+  "cities": {
+    "bangalore": {
+      "city_name": "Bangalore (Bengaluru)",
+      "state": "Karnataka",
+      "description": "India's Silicon Valley - Home to maximum tech companies and startups",
+      "total_companies": 20,
+      "internship_count": "3544+",
+      "average_stipend_range": "₹15,000 - ₹1,20,000/month",
+      "top_companies": [
+        {
+          "name": "Amazon India",
+          "type": "E-commerce & Cloud",
+          "stipend": "₹80,000-1,00,000/month",
+          "website": "https://www.amazon.jobs"
+        },
+        {
+          "name": "Flipkart",
+          "type": "E-commerce",
+          "stipend": "₹80,000-1,00,000/month",
+          "website": "https://www.flipkartcareers.com"
+        },
+        {
+          "name": "Google India",
+          "type": "Product Company",
+          "stipend": "₹1,00,000-1,20,000/month",
+          "website": "https://careers.google.com"
+        },
+        {
+          "name": "Microsoft India",
+          "type": "Product Company",
+          "stipend": "₹80,000-1,00,000/month",
+          "website": "https://careers.microsoft.com"
+        },
+        {
+          "name": "Uber India",
+          "type": "Ride-sharing",
+          "stipend": "₹80,000-1,20,000/month",
+          "website": "https://www.uber.com/careers"
+        }
+      ]
+    },
+    "mumbai": {
+      "city_name": "Mumbai",
+      "state": "Maharashtra",
+      "description": "Financial capital - Hub for FinTech and Investment Banks",
+      "total_companies": 15,
+      "internship_count": "3780+",
+      "average_stipend_range": "₹10,000 - ₹1,00,000/month",
+      "top_companies": [
+        {
+          "name": "Goldman Sachs",
+          "type": "Investment Banking",
+          "stipend": "₹50,000-80,000/month",
+          "website": "https://www.goldmansachs.com/careers"
+        },
+        {
+          "name": "Morgan Stanley",
+          "type": "Investment Banking",
+          "stipend": "₹50,000-70,000/month",
+          "website": "https://www.morganstanley.com/careers"
+        },
+        {
+          "name": "JP Morgan Chase",
+          "type": "Investment Banking",
+          "stipend": "₹60,000-80,000/month",
+          "website": "https://careers.jpmorgan.com"
+        }
+      ]
+    },
+    "pune": {
+      "city_name": "Pune",
+      "state": "Maharashtra",
+      "description": "Education & Auto hub - Growing IT sector",
+      "total_companies": 12,
+      "internship_count": "2500+",
+      "average_stipend_range": "₹8,000 - ₹80,000/month",
+      "top_companies": [
+        {
+          "name": "Infosys Pune",
+          "type": "IT Services",
+          "stipend": "₹20,000-40,000/month",
+          "website": "https://www.infosys.com/careers"
+        },
+        {
+          "name": "Persistent Systems",
+          "type": "Product Company",
+          "stipend": "₹20,000-40,000/month",
+          "website": "https://www.persistent.com/careers"
+        },
+        {
+          "name": "Druva",
+          "type": "Cloud",
+          "stipend": "₹40,000-60,000/month",
+          "website": "https://www.druva.com/careers"
+        }
+      ]
+    },
+    "delhi_ncr": {
+      "city_name": "Delhi/NCR",
+      "state": "Delhi/Haryana/UP",
+      "description": "Capital region - Mix of MNCs and startups",
+      "total_companies": 12,
+      "internship_count": "2000+",
+      "average_stipend_range": "₹10,000 - ₹1,00,000/month",
+      "top_companies": [
+        {
+          "name": "Paytm",
+          "type": "FinTech",
+          "stipend": "₹25,000-50,000/month",
+          "website": "https://paytm.com/careers"
+        },
+        {
+          "name": "Zomato",
+          "type": "Food Delivery",
+          "stipend": "₹40,000-70,000/month",
+          "website": "https://www.zomato.com/careers"
+        },
+        {
+          "name": "Adobe Noida",
+          "type": "Product Company",
+          "stipend": "₹60,000-90,000/month",
+          "website": "https://careers.adobe.com"
+        }
+      ]
+    },
+    "hyderabad": {
+      "city_name": "Hyderabad",
+      "state": "Telangana",
+      "description": "Cyberabad - Major hub for global tech companies",
+      "total_companies": 15,
+      "internship_count": "3010+",
+      "average_stipend_range": "₹15,000 - ₹1,20,000/month",
+      "top_companies": [
+        {
+          "name": "Microsoft IDC",
+          "type": "Product Company",
+          "stipend": "₹80,000-1,00,000/month",
+          "website": "https://www.microsoft.com/careers"
+        },
+        {
+          "name": "Google Hyderabad",
+          "type": "Product Company",
+          "stipend": "₹1,00,000-1,20,000/month",
+          "website": "https://careers.google.com"
+        },
+        {
+          "name": "Amazon Hyderabad",
+          "type": "E-commerce & Cloud",
+          "stipend": "₹80,000-1,00,000/month",
+          "website": "https://www.amazon.jobs"
+        }
+      ]
+    },
+    "chennai": {
+      "city_name": "Chennai",
+      "state": "Tamil Nadu",
+      "description": "Automobile & IT hub",
+      "total_companies": 10,
+      "internship_count": "2000+",
+      "average_stipend_range": "₹10,000 - ₹80,000/month",
+      "top_companies": [
+        {
+          "name": "Cognizant",
+          "type": "IT Services",
+          "stipend": "₹15,000-28,000/month",
+          "website": "https://careers.cognizant.com"
+        },
+        {
+          "name": "Freshworks",
+          "type": "SaaS",
+          "stipend": "₹40,000-70,000/month",
+          "website": "https://www.freshworks.com/careers"
+        },
+        {
+          "name": "Zoho",
+          "type": "SaaS",
+          "stipend": "₹20,000-40,000/month",
+          "website": "https://www.zoho.com/careers"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_companies": 70,
+    "cities": 6,
+    "total_listings": "18,000+",
+    "highest_stipend": "₹1,20,000/month",
+    "best_city_opportunities": "Bangalore",
+    "best_for_beginners": "Pune"
+  }
+}

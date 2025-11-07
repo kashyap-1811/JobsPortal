@@ -1,0 +1,862 @@
+{
+  "metadata": {
+    "title": "Internship Application Timeline 2026 - Month-by-Month Guide",
+    "last_updated": "November 2025",
+    "purpose": "Complete calendar with application deadlines and preparation tips",
+    "target_audience": "Students seeking off-campus internships in 2026"
+  },
+  "monthly_timeline": {
+    "january": {
+      "month": "January 2026",
+      "description": "Peak internship season begins - Multiple major companies start hiring",
+      "total_opportunities": 3,
+      "importance": "High",
+      "companies": [
+        {
+          "name": "Trilogy Innovations",
+          "program": "Summer Internship",
+          "application_window": "January - September 2026",
+          "apply_by": "September 2026",
+          "duration": "2 months",
+          "location": "Bangalore (Remote)",
+          "stipend": "₹75,000/month",
+          "eligibility": "B.Tech/M.Tech/BSC/MSC/BCA/MCA - 2026, 2027 batch",
+          "website": "https://innovations.trilogy.com",
+          "apply_link": "https://tinyurl.com/Trilogy-Innovations-27",
+          "selection_process": [
+            "120-min technical test",
+            "CCAT",
+            "Technical interviews",
+            "PCCAT"
+          ],
+          "priority": "High"
+        },
+        {
+          "name": "American Express",
+          "program": "Code Street",
+          "application_window": "January - March 2026",
+          "apply_by": "March 2026",
+          "type": "Summer Internship",
+          "target": "Female students only",
+          "stipend": "₹35,000 - ₹70,000/month",
+          "eligibility": "3rd year (sometimes 2nd/final year) - Technical degree required",
+          "website": "https://www.americanexpress.com/en-in/careers",
+          "portal": "HackerEarth (check when live)",
+          "priority": "High"
+        },
+        {
+          "name": "Uber",
+          "program": "HackTag Hackathon",
+          "application_window": "January - February 2026",
+          "type": "Hackathon + Internship",
+          "stipend": "₹1,20,000/month",
+          "prizes": "₹5 lakh for top 3 teams",
+          "eligibility": "1st to final year - all branches",
+          "website": "https://www.uber.com/in/en/careers/university/",
+          "apply_link": "https://unstop.com",
+          "benefits": [
+            "Mentorship cohort",
+            "PPO/PPI opportunities"
+          ],
+          "priority": "Very High"
+        }
+      ],
+      "action_items": [
+        "Finalize resume - make it ATS-friendly",
+        "Complete at least 2-3 projects and deploy them",
+        "Start applying to Trilogy, Amex, Uber immediately",
+        "Network on LinkedIn - connect with employees for referrals",
+        "Practice mock interviews",
+        "Solve 150+ LeetCode problems (Easy/Medium)"
+      ],
+      "preparation_focus": [
+        "Resume building",
+        "Project deployment",
+        "DSA practice",
+        "Networking"
+      ]
+    },
+    "february": {
+      "month": "February 2026",
+      "description": "IIT research programs and major company applications continue",
+      "total_opportunities": 2,
+      "importance": "High",
+      "companies": [
+        {
+          "name": "IIT Research Internships",
+          "programs": [
+            "IIT Bombay",
+            "IIT Madras",
+            "IIT Kanpur RISE",
+            "IIT Roorkee SPARK",
+            "IIT Gandhinagar SRIP"
+          ],
+          "application_window": "February - March 2026",
+          "duration": "6-12 weeks (summer)",
+          "stipend": "Varies by IIT (₹8,000 - ₹15,000/month)",
+          "eligibility": "UG 3rd/4th year, PG 2nd year - Good academic record required",
+          "accommodation": "Often provided by IIT",
+          "focus": "Full-time research",
+          "websites": {
+            "IIT_Bombay": "https://ircc.iitb.ac.in",
+            "IIT_Madras": "https://internship.iitm.ac.in",
+            "IIT_Kanpur": "https://www.iitk.ac.in/rise",
+            "IIT_Roorkee": "https://spark.iitr.ac.in",
+            "IIT_Gandhinagar": "https://srip.iitgn.ac.in"
+          },
+          "priority": "High for research aspirants"
+        },
+        {
+          "name": "Flipkart",
+          "program": "Runway (Female only)",
+          "application_window": "February - March 2026",
+          "eligibility": "2nd or 3rd year B.Tech/BE - Female students",
+          "website": "https://www.flipkartcareers.com/flipkart/runway",
+          "apply_via": "Campus portal or Unstop",
+          "priority": "High"
+        }
+      ],
+      "action_items": [
+        "Apply to IIT internships if interested in research",
+        "Female students: Apply to Flipkart Runway",
+        "Continue DSA practice daily",
+        "Build project demonstrations ready",
+        "Update GitHub with clean, documented code",
+        "Prepare for ongoing interview processes"
+      ],
+      "preparation_focus": [
+        "Research proposals (for IITs)",
+        "Project demos",
+        "GitHub profile",
+        "Interview prep"
+      ]
+    },
+    "march": {
+      "month": "March 2026",
+      "description": "Major programs including Walmart Code Hers and GSoC open",
+      "total_opportunities": 3,
+      "importance": "Very High",
+      "companies": [
+        {
+          "name": "Walmart",
+          "program": "Code Hers (Female only)",
+          "application_window": "Mid-February to Mid-March 2026",
+          "apply_by": "Mid-March 2026",
+          "stipend": "₹1,00,000 - ₹1,10,000/month",
+          "eligibility": "B.Tech/BE 3rd/4th year, M.E/M.Tech 2nd year - 7+ CGPA - Female only",
+          "website": "https://careers.walmart.com",
+          "apply_link": "https://unstop.com/competitions/codehers",
+          "benefits": "PPO and PPI opportunities",
+          "priority": "Very High"
+        },
+        {
+          "name": "JusPay",
+          "program": "General Internship",
+          "application_window": "Starts March 2026",
+          "stipend": "₹40,000/month",
+          "eligibility": "3rd/4th year BE/B.Tech",
+          "website": "https://juspay.in/careers",
+          "gender": "Open to all",
+          "priority": "Medium"
+        },
+        {
+          "name": "Google",
+          "program": "Summer of Code (GSoC)",
+          "application_window": "March 24 - April 8, 2026",
+          "apply_by": "April 8, 2026",
+          "duration": "12 weeks",
+          "stipend": "$3,000 - $6,000 USD",
+          "eligibility": "18+ years, open source contribution",
+          "website": "https://summerofcode.withgoogle.com",
+          "timeline": {
+            "discuss_ideas": "Feb 27 - Mar 24",
+            "application_period": "Mar 24 - Apr 8",
+            "projects_announced": "May",
+            "coding_period": "May - August"
+          },
+          "priority": "Very High"
+        }
+      ],
+      "action_items": [
+        "Female students: Apply to Walmart Code Hers immediately",
+        "GSoC: Start discussing ideas with mentoring organizations",
+        "Submit GSoC proposal by April 8",
+        "Apply to JusPay",
+        "Peak application season - apply to multiple companies",
+        "Prepare for summer internship start"
+      ],
+      "preparation_focus": [
+        "GSoC proposal writing",
+        "Competitive coding",
+        "Open source contributions",
+        "System design basics"
+      ]
+    },
+    "april": {
+      "month": "April 2026",
+      "description": "Relatively light month - Focus on skill building",
+      "total_opportunities": 0,
+      "importance": "Low (Preparation month)",
+      "companies": [],
+      "action_items": [
+        "Light month with fewer opportunities",
+        "Focus on DSA intensive practice",
+        "Build or improve existing projects",
+        "Wait for GSoC results (announced in May)",
+        "Strengthen fundamentals: DBMS, OS, Networks",
+        "Practice system design",
+        "Update resume with new projects",
+        "Connect with alumni for insights"
+      ],
+      "preparation_focus": [
+        "DSA mastery",
+        "System design",
+        "Project improvement",
+        "Fundamental CS concepts"
+      ]
+    },
+    "may": {
+      "month": "May 2026",
+      "description": "Microsoft Engage and Flipkart Grid season",
+      "total_opportunities": 2,
+      "importance": "High",
+      "companies": [
+        {
+          "name": "Microsoft",
+          "program": "Engage",
+          "application_window": "May - June 2026",
+          "note": "Not every year - check 2026 status",
+          "target": "2nd year students (B.Tech/BE)",
+          "requirements": "6+ CGPA",
+          "stipend": "Competitive (₹80,000 - ₹1,00,000/month)",
+          "duration": "4 weeks mentorship + potential 12-week internship",
+          "website": "https://careers.microsoft.com/students",
+          "ppo_probability": "High",
+          "priority": "Very High"
+        },
+        {
+          "name": "Flipkart",
+          "program": "Grid",
+          "application_window": "May or June 2026",
+          "apply_by": "June 2026",
+          "stipend": "₹1,00,000/month",
+          "eligibility": "Pre-final or final year (B.Tech/BE/M.Tech/MS)",
+          "website": "https://www.flipkartcareers.com/flipkart/grid",
+          "apply_link": "https://unstop.com",
+          "prizes": "₹6,00,000 for top 3 teams",
+          "package": "Up to 32 LPA for PPO",
+          "benefits": "Access to exclusive Flipkart events",
+          "priority": "Very High"
+        }
+      ],
+      "action_items": [
+        "2nd year students: Check Microsoft Engage availability",
+        "Apply to Flipkart Grid hackathon",
+        "GSoC participants: Start coding period",
+        "Others: Continue project building and DSA practice",
+        "Participate in online coding competitions",
+        "Prepare for technical interviews"
+      ],
+      "preparation_focus": [
+        "Hackathon preparation",
+        "Team formation",
+        "Problem-solving speed",
+        "Interview readiness"
+      ]
+    },
+    "june": {
+      "month": "June 2026",
+      "description": "Cisco Ideathon registration opens",
+      "total_opportunities": 1,
+      "importance": "Medium",
+      "companies": [
+        {
+          "name": "Cisco",
+          "program": "Ideathon",
+          "registration_starts": "June 2026",
+          "internship_period": "January - July 2027",
+          "organizer": "Cisco Networking Academy",
+          "ppo": "May be offered to final year students based on performance",
+          "website": "https://www.netacad.com",
+          "careers": "https://jobs.cisco.com",
+          "priority": "Medium"
+        }
+      ],
+      "action_items": [
+        "Register for Cisco Ideathon",
+        "Complete ongoing internship selection processes",
+        "For those without internships: Focus on learning new skills",
+        "Build at least one major project",
+        "Contribute to open source",
+        "Prepare for next application cycle"
+      ],
+      "preparation_focus": [
+        "New technology learning",
+        "Advanced projects",
+        "Open source",
+        "Certifications"
+      ]
+    },
+    "july": {
+      "month": "July 2026",
+      "description": "Goldman Sachs and D.E. Shaw Ascent applications open",
+      "total_opportunities": 2,
+      "importance": "Very High",
+      "companies": [
+        {
+          "name": "Goldman Sachs",
+          "program": "Summer Internship",
+          "application_starts": "July 2026",
+          "target": "Undergraduate students",
+          "stipend": "₹60,000/month",
+          "locations": [
+            "Bangalore",
+            "Mumbai",
+            "Hyderabad"
+          ],
+          "website": "https://www.goldmansachs.com/careers",
+          "ppo_probability": "Very High",
+          "priority": "Very High"
+        },
+        {
+          "name": "D.E. Shaw",
+          "program": "Ascent (Female only)",
+          "application_window": "July - August 2026",
+          "eligibility": {
+            "BTech_BE": "2nd or 3rd year",
+            "Dual_Degree": "3rd or 4th year",
+            "MTech_MS": "1st year"
+          },
+          "stipend": "₹50,000/month",
+          "purpose": "Increase female participation in tech",
+          "website": "https://www.deshawindia.com/careers",
+          "priority": "High"
+        }
+      ],
+      "action_items": [
+        "Apply to Goldman Sachs immediately when applications open",
+        "Female students: Apply to D.E. Shaw Ascent",
+        "Prepare for finance domain questions (for Goldman)",
+        "Strong DSA practice essential",
+        "Mock interviews for investment banking roles",
+        "Build finance-related projects if targeting banks"
+      ],
+      "preparation_focus": [
+        "Finance domain knowledge",
+        "Probability & statistics",
+        "Advanced DSA",
+        "Mock interviews"
+      ]
+    },
+    "august": {
+      "month": "August 2026",
+      "description": "Myntra WeForShe hackathon",
+      "total_opportunities": 1,
+      "importance": "Medium",
+      "companies": [
+        {
+          "name": "Myntra",
+          "program": "Hacker Ramp (WeForShe 2026)",
+          "timeline": "Around August 27, 2026",
+          "target": "Women in tech",
+          "format": "Hackathon - multiple phases",
+          "process": [
+            "Ideation phase",
+            "Application submission",
+            "Multiple rounds",
+            "Grand finale"
+          ],
+          "winners_announcement": "September 2026",
+          "cash_prize": "₹4.6 lakh distributed among winners",
+          "website": "https://careers.myntra.com",
+          "apply_via": "Unstop or company portal",
+          "priority": "Medium"
+        }
+      ],
+      "action_items": [
+        "Female students: Register for Myntra Hacker Ramp",
+        "Form teams for hackathon",
+        "Start preparing for September applications",
+        "Continue skill development",
+        "Update portfolio and resume",
+        "Prepare for fall recruitment season"
+      ],
+      "preparation_focus": [
+        "Hackathon strategies",
+        "Team collaboration",
+        "Product thinking",
+        "Presentation skills"
+      ]
+    },
+    "september": {
+      "month": "September 2026",
+      "description": "JP Morgan Code for Good hackathon",
+      "total_opportunities": 1,
+      "importance": "High",
+      "companies": [
+        {
+          "name": "JP Morgan Chase",
+          "program": "Code for Good",
+          "application_window": "September - October 2026",
+          "format": "24-hour hackathon",
+          "stipend": "₹75,000/month (for internship conversion)",
+          "eligibility": {
+            "cgpa": "7.0 or 70%+ marks",
+            "skills": "Strong teamwork and programming",
+            "degree": "Undergraduate or graduate"
+          },
+          "locations": [
+            "Hyderabad",
+            "Bangalore",
+            "Mumbai"
+          ],
+          "process": [
+            "Online assessment",
+            "HireVue interviews",
+            "On-site hackathon"
+          ],
+          "website": "https://careers.jpmorgan.com/us/en/students/programs/code-for-good",
+          "priority": "Very High"
+        }
+      ],
+      "action_items": [
+        "Apply to JP Morgan Code for Good",
+        "Prepare for online assessments",
+        "Practice coding under time pressure",
+        "Review past Code for Good problem statements",
+        "Form or join a strong team",
+        "Prepare for behavioral interviews"
+      ],
+      "preparation_focus": [
+        "Fast coding",
+        "Team building",
+        "Social good projects",
+        "Behavioral interview prep"
+      ]
+    },
+    "october": {
+      "month": "October 2026",
+      "description": "MAJOR MONTH - Google SDE and Morgan Stanley applications open",
+      "total_opportunities": 2,
+      "importance": "CRITICAL",
+      "companies": [
+        {
+          "name": "Google",
+          "program": "SDE Internship Summer 2027",
+          "application_window": "October - November 2026",
+          "apply_by": "November 2026",
+          "type": "Summer internship 2027",
+          "stipend": "₹1,00,000 - ₹1,20,000/month",
+          "duration": "10-12 weeks",
+          "eligibility": {
+            "degree": "Bachelor's, Master's, or PhD in CS or related",
+            "experience": "Hands-on programming required",
+            "skills": "Strong DSA essential"
+          },
+          "locations": [
+            "Bangalore",
+            "Hyderabad",
+            "Gurgaon"
+          ],
+          "website": "https://careers.google.com/students",
+          "apply_link": "https://www.google.com/about/careers/applications/jobs/results/?q=intern",
+          "priority": "CRITICAL"
+        },
+        {
+          "name": "Morgan Stanley",
+          "program": "Technology Summer Analyst",
+          "application_window": "October - December 2026",
+          "target": "3rd/4th year students",
+          "stipend": "₹50,000/month",
+          "locations": [
+            "Mumbai",
+            "Bangalore"
+          ],
+          "website": "https://www.morganstanley.com/careers",
+          "priority": "Very High"
+        }
+      ],
+      "action_items": [
+        "APPLY TO GOOGLE SDE IMMEDIATELY - Don't miss this!",
+        "Apply to Morgan Stanley",
+        "This is THE most important month",
+        "Get referrals if possible",
+        "Apply in first 48 hours for best visibility",
+        "Prepare intensively for Google interviews",
+        "Practice system design questions",
+        "Review all DSA concepts thoroughly"
+      ],
+      "preparation_focus": [
+        "Google interview prep",
+        "System design",
+        "Behavioral questions",
+        "Mock interviews with peers"
+      ]
+    },
+    "november": {
+      "month": "November 2026",
+      "description": "Intuit applications and Google STEP opens",
+      "total_opportunities": 2,
+      "importance": "Very High",
+      "companies": [
+        {
+          "name": "Intuit",
+          "program": "Software Engineering Intern",
+          "application_opens": "November 2026",
+          "eligibility": "3rd or 4th year students",
+          "stipend": "₹1,00,000/month",
+          "location": "Bangalore",
+          "website": "https://www.intuit.com/careers/students",
+          "priority": "Very High"
+        },
+        {
+          "name": "Google",
+          "program": "STEP Internship",
+          "application_window": "November - Mid-December 2026",
+          "apply_by": "Mid-December 2026",
+          "target": {
+            "India": "Female students only (1st or 2nd year)",
+            "Outside_India": "Open to all"
+          },
+          "duration": "10-12 weeks (May-Aug 2027)",
+          "stipend": "₹1,00,000+/month",
+          "locations": [
+            "Bengaluru",
+            "Hyderabad",
+            "Pune"
+          ],
+          "requirements": [
+            "Basic programming",
+            "Technical interviews"
+          ],
+          "website": "https://buildyourfuture.withgoogle.com/programs/step",
+          "note": "Status uncertain for 2026 - check official website",
+          "priority": "Critical for eligible students"
+        }
+      ],
+      "action_items": [
+        "Apply to Intuit",
+        "Female 1st/2nd year: Apply to Google STEP",
+        "Deadline approaching - apply quickly",
+        "Continue interview preparations",
+        "Follow up on October applications",
+        "Network with current interns at target companies",
+        "Prepare for winter internship interviews"
+      ],
+      "preparation_focus": [
+        "Interview scheduling",
+        "Mock interviews",
+        "Resume refinement",
+        "Company research"
+      ]
+    },
+    "december": {
+      "month": "December 2026",
+      "description": "Final applications for 2027 summer - Google STEP deadline",
+      "total_opportunities": 1,
+      "importance": "High",
+      "companies": [
+        {
+          "name": "Google",
+          "program": "STEP Internship",
+          "deadline": "Mid-December 2026",
+          "note": "LAST CHANCE to apply",
+          "priority": "Critical (if eligible)"
+        }
+      ],
+      "action_items": [
+        "Google STEP: Submit by mid-December (FINAL DEADLINE)",
+        "Complete all pending applications",
+        "Prepare for January 2027 interview calls",
+        "Review and strengthen weak areas",
+        "Plan for next year's applications",
+        "Finalize projects for resume",
+        "Enjoy winter break while staying prepared",
+        "Start thinking about 2027 internship cycle"
+      ],
+      "preparation_focus": [
+        "Interview prep",
+        "Project finalization",
+        "Skill gap analysis",
+        "2027 planning"
+      ]
+    }
+  },
+  "comprehensive_preparation_guide": {
+    "critical_requirements": {
+      "before_applying": {
+        "resume": {
+          "format": "1-page ATS-friendly PDF",
+          "sections": [
+            "Education",
+            "Skills",
+            "Projects",
+            "Experience",
+            "Achievements"
+          ],
+          "tips": [
+            "Quantify achievements with numbers",
+            "Use action verbs (Developed, Implemented, Optimized)",
+            "No spelling or grammar errors",
+            "Tailor for each company",
+            "Include GitHub and LinkedIn links"
+          ],
+          "tools": [
+            "Overleaf (LaTeX)",
+            "Canva",
+            "Resume.io",
+            "Internshala Resume Builder"
+          ]
+        },
+        "projects": {
+          "minimum_required": "2-3 solid projects",
+          "must_have": [
+            "GitHub repositories with proper README",
+            "Live deployment links (for web projects)",
+            "Tech stack clearly mentioned",
+            "Problem-solving focus",
+            "Clean and well-commented code"
+          ],
+          "project_ideas": [
+            "Full-stack web application",
+            "Mobile app (Flutter/React Native)",
+            "ML/AI project with real dataset",
+            "Open source contribution",
+            "System design implementation"
+          ]
+        },
+        "dsa_preparation": {
+          "platform": "LeetCode",
+          "problems_required": "150-200 problems (Easy/Medium)",
+          "topics": [
+            "Arrays and Strings",
+            "Linked Lists",
+            "Trees and Graphs",
+            "Dynamic Programming",
+            "Sorting and Searching",
+            "Recursion and Backtracking",
+            "Greedy Algorithms",
+            "Bit Manipulation"
+          ],
+          "company_specific": "Practice company-tagged questions",
+          "mock_interviews": "At least 10 mock interviews before actual",
+          "time_allocation": "2-3 hours daily for 3-4 months"
+        },
+        "technical_fundamentals": {
+          "must_know": [
+            "OOP concepts (Inheritance, Polymorphism, Encapsulation, Abstraction)",
+            "DBMS (SQL queries, normalization, transactions, indexing)",
+            "Operating Systems (processes, threads, memory management, deadlocks)",
+            "Computer Networks (TCP/IP, HTTP, DNS, routing)",
+            "System Design basics (for senior roles)"
+          ]
+        },
+        "soft_skills": {
+          "communication": "Clear and structured responses",
+          "problem_solving": "Think out loud during interviews",
+          "teamwork": "Prepare examples from projects/competitions",
+          "leadership": "Any position of responsibility"
+        },
+        "online_presence": {
+          "github": {
+            "requirements": [
+              "Active contributions",
+              "Well-organized repositories",
+              "Comprehensive README files",
+              "Clean commit history"
+            ]
+          },
+          "linkedin": {
+            "requirements": [
+              "Professional photo",
+              "100% complete profile",
+              "Connect with seniors/alumni",
+              "Engage with tech content",
+              "Share your projects"
+            ]
+          }
+        }
+      }
+    },
+    "application_strategy": {
+      "timing": {
+        "early_advantage": "Apply within first 48 hours of opening",
+        "reason": "Rolling basis selections, later applications face stiffer competition",
+        "tracking": "Maintain application spreadsheet"
+      },
+      "quantity": {
+        "minimum_applications": "15-20 companies",
+        "strategy": "Mix of Tier-1, Tier-2, Tier-3 companies",
+        "reason": "Success rate is often 5-10%, apply to many"
+      },
+      "referrals": {
+        "importance": "Very high - resumes with referrals get priority",
+        "how_to_get": [
+          "Connect with employees on LinkedIn",
+          "Reach out to alumni",
+          "Attend company events/webinars",
+          "Participate in company hackathons"
+        ]
+      },
+      "follow_up": {
+        "timing": "Follow up after 1-2 weeks",
+        "method": "Email or LinkedIn message",
+        "content": "Polite inquiry about application status"
+      },
+      "platform_restrictions": {
+        "warning": "Some platforms limit applications (2 per month, 3 per 3 months)",
+        "strategy": "Apply strategically to matching roles only"
+      }
+    },
+    "interview_preparation": {
+      "coding_rounds": {
+        "duration": "1-2 hours typically",
+        "problems": "2-3 DSA questions",
+        "tips": [
+          "Clarify problem statement before coding",
+          "Discuss approach before implementation",
+          "Think out loud",
+          "Test with edge cases",
+          "Optimize if time permits"
+        ]
+      },
+      "technical_rounds": {
+        "duration": "45-60 minutes",
+        "topics": [
+          "DSA deep dive",
+          "Projects discussion",
+          "CS fundamentals",
+          "Problem-solving"
+        ],
+        "tips": [
+          "Be thorough with resume projects",
+          "Know every technology mentioned",
+          "Prepare to explain design decisions",
+          "Practice whiteboard coding"
+        ]
+      },
+      "behavioral_rounds": {
+        "common_questions": [
+          "Tell me about yourself",
+          "Why this company?",
+          "Describe a challenging project",
+          "How do you handle deadlines?",
+          "Where do you see yourself in 5 years?"
+        ],
+        "framework": "Use STAR method (Situation, Task, Action, Result)",
+        "preparation": "Prepare 5-7 stories from past experiences"
+      },
+      "system_design": {
+        "for": "Senior positions or specific companies",
+        "topics": [
+          "Scalability concepts",
+          "Database design",
+          "Caching strategies",
+          "Load balancing",
+          "Microservices architecture"
+        ],
+        "practice": "Design popular systems (WhatsApp, Twitter, Uber)"
+      }
+    },
+    "resources": {
+      "coding_practice": [
+        {
+          "name": "LeetCode",
+          "url": "https://leetcode.com",
+          "focus": "Primary DSA practice"
+        },
+        {
+          "name": "GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org",
+          "focus": "Tutorials + practice"
+        },
+        {
+          "name": "InterviewBit",
+          "url": "https://www.interviewbit.com",
+          "focus": "Interview prep"
+        },
+        {
+          "name": "HackerRank",
+          "url": "https://www.hackerrank.com",
+          "focus": "Company tests"
+        },
+        {
+          "name": "Codeforces",
+          "url": "https://codeforces.com",
+          "focus": "Competitive programming"
+        }
+      ],
+      "interview_prep": [
+        {
+          "name": "Pramp",
+          "url": "https://www.pramp.com",
+          "focus": "Free mock interviews"
+        },
+        {
+          "name": "InterviewCake",
+          "url": "https://www.interviewcake.com",
+          "focus": "Interview strategies"
+        },
+        {
+          "name": "System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "focus": "System design"
+        }
+      ],
+      "learning_platforms": [
+        {
+          "name": "Coursera",
+          "url": "https://www.coursera.org"
+        },
+        {
+          "name": "Udemy",
+          "url": "https://www.udemy.com"
+        },
+        {
+          "name": "FreeCodeCamp",
+          "url": "https://www.freecodecamp.org"
+        }
+      ]
+    }
+  },
+  "peak_months": {
+    "highest_priority": [
+      "October",
+      "November",
+      "March",
+      "January"
+    ],
+    "description": "Most applications and highest-value companies in these months",
+    "strategy": "Be fully prepared by September for October rush"
+  },
+  "success_tips": [
+    "Start preparing 3-4 months before peak season",
+    "Quality projects > Quantity - Focus on impactful work",
+    "Network actively - LinkedIn connections lead to referrals",
+    "Apply early - First 48 hours have highest visibility",
+    "Track everything - Maintain detailed application spreadsheet",
+    "Stay consistent - Daily DSA practice (1-2 problems minimum)",
+    "Build in public - Showcase work on GitHub/LinkedIn",
+    "Learn from rejections - Each interview is practice",
+    "Stay updated - Follow company career pages and job portals",
+    "Be persistent - Success rate is low, apply to many companies",
+    "Prepare holistically - DSA + projects + fundamentals + soft skills",
+    "Practice mock interviews with peers",
+    "Read interview experiences on GeeksforGeeks/LeetCode",
+    "Don't wait for perfect resume - Start applying and improve iteratively"
+  ],
+  "common_mistakes_to_avoid": [
+    "Applying late after deadlines pass",
+    "Not preparing DSA thoroughly",
+    "Weak or incomplete resume",
+    "No live projects to show",
+    "Not taking referrals seriously",
+    "Applying randomly without preparation",
+    "Giving up after few rejections",
+    "Not following up on applications",
+    "Poor time management during interviews",
+    "Not researching company before interview",
+    "Lying on resume or in interviews",
+    "Not practicing mock interviews"
+  ]
+}
